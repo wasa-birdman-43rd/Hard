@@ -5,7 +5,7 @@
 	(uuid "2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x03"
+		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,10 +90,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x03_1_1"
+			(symbol "Conn_01x04_1_1"
 				(rectangle
 					(start -1.27 3.81)
-					(end 1.27 -3.81)
+					(end 1.27 -6.35)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -127,6 +127,17 @@
 				(rectangle
 					(start -1.27 -2.413)
 					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -182,6 +193,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -602,6 +631,10 @@
 	(no_connect
 		(at 142.24 106.68)
 		(uuid "0367525e-631e-4304-aa1a-529487cd9e60")
+	)
+	(no_connect
+		(at 101.6 72.39)
+		(uuid "7184b702-1744-446c-b30a-06fddb0159bf")
 	)
 	(bus_entry
 		(at 181.61 114.3)
@@ -1058,7 +1091,7 @@
 		(uuid "b1167671-eb20-4c00-8a48-d001c166ae4b")
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
+		(lib_id "Connector_Generic:Conn_01x04")
 		(at 96.52 67.31 0)
 		(mirror y)
 		(unit 1)
@@ -1069,27 +1102,25 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3ee55945-063a-4502-99d3-118c1a8c08a6")
+		(uuid "114ac818-9cde-4c57-b462-cd2b37dcd8db")
 		(property "Reference" "J1"
-			(at 93.98 66.0399 0)
+			(at 96.52 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "CAN_IF"
-			(at 93.98 68.5799 0)
+			(at 96.52 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -1114,7 +1145,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 96.52 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -1125,14 +1156,17 @@
 				)
 			)
 		)
-		(pin "3"
-			(uuid "c5a83b95-fc85-4920-92b6-00cb217e9490")
+		(pin "2"
+			(uuid "57122723-ad68-4776-a311-6f4eb011601f")
 		)
 		(pin "1"
-			(uuid "f9b40c25-56d2-44d6-b4ed-1b9bc79c6ef0")
+			(uuid "205a2277-6716-4458-964a-58fdd92695c2")
 		)
-		(pin "2"
-			(uuid "551e25d1-139c-4634-88d3-cca6718a2b2a")
+		(pin "3"
+			(uuid "2846a3ca-8e15-4c83-a0bc-da9aae81c60e")
+		)
+		(pin "4"
+			(uuid "5a7e361b-d263-421e-b809-a5d67f17e29e")
 		)
 		(instances
 			(project "Tail"
