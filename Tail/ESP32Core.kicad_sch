@@ -3168,7 +3168,7 @@
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4156,7 +4156,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 60.96) (xy 231.14 60.96)
+			(xy 270.51 60.96) (xy 257.81 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4276,6 +4276,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 60.96) (xy 231.14 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a908b48-ef3c-4a41-a150-96c3b68fece7")
+	)
+	(wire
+		(pts
 			(xy 30.48 119.38) (xy 30.48 121.92)
 		)
 		(stroke
@@ -4376,6 +4386,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 63.5) (xy 231.14 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99f8da5c-5408-4677-ab0b-e40b0175af5e")
+	)
+	(wire
+		(pts
 			(xy 30.48 121.92) (xy 31.75 121.92)
 		)
 		(stroke
@@ -4416,7 +4436,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 63.5) (xy 231.14 63.5)
+			(xy 270.51 63.5) (xy 257.81 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4775,7 +4795,7 @@
 		(uuid "6f064456-3774-4445-91dd-15f29634c643")
 	)
 	(label "USB_D-"
-		(at 240.03 63.5 180)
+		(at 270.51 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4785,7 +4805,7 @@
 		(uuid "7e24b347-e0cd-4fac-b9c8-5e9d0f3d0769")
 	)
 	(label "USB_D+"
-		(at 240.03 60.96 180)
+		(at 270.51 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5322,85 +5342,6 @@
 			(project "ESP32Core"
 				(path "/d339b9d8-51a7-460e-bb19-8d8c25d3e2aa"
 					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "VDD_1")
-		(lib_id "power:VDD")
-		(at 133.35 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "03e3682c-b361-4bf7-b7ea-12daf8e46070")
-		(property "Reference" "#PWR0105"
-			(at 133.35 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 133.35 141.9212 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 133.35 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e8d86a0-0714-4ba4-b5c6-3cd734d47db3")
-		)
-		(instances
-			(project "Tail"
-				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/1d5a8e14-62ae-42bc-9423-e5163eea152d"
-					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -6806,6 +6747,85 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 254 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5d45ce0f-1947-4663-9822-271a5bfeb287")
+		(property "Reference" "R18"
+			(at 259.334 56.896 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22"
+			(at 259.334 59.436 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 62.738 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 254 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "854bd728-7387-4ea6-a428-e37fbaae39f2")
+		)
+		(pin "1"
+			(uuid "93fa4897-4c22-4468-ae57-b9a10c0898f6")
+		)
+		(instances
+			(project "Tail"
+				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/1d5a8e14-62ae-42bc-9423-e5163eea152d"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 113.03 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -7968,6 +7988,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 254 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83378d0f-9cc1-4b07-8af4-09d03de8b9a1")
+		(property "Reference" "R19"
+			(at 259.588 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22"
+			(at 259.588 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 65.278 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 254 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ad81b1ac-99c0-4dce-8e6c-6de71b0964ae")
+		)
+		(pin "1"
+			(uuid "a175570e-6087-4f99-8edf-deb76bc6b8c1")
+		)
+		(instances
+			(project "Tail"
+				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/1d5a8e14-62ae-42bc-9423-e5163eea152d"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 48.26 64.77 0)
 		(unit 1)
@@ -8339,6 +8438,85 @@
 			(project "Tail"
 				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/1d5a8e14-62ae-42bc-9423-e5163eea152d"
 					(reference "C101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "VDD_1")
+		(lib_id "power:VDD")
+		(at 133.35 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94355ad3-54ab-45ff-9e6f-f5e4ee7451ae")
+		(property "Reference" "#PWR053"
+			(at 133.35 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD_USB"
+			(at 133.35 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 133.35 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea86df92-8816-4faa-8597-e7ac9d7050a8")
+		)
+		(instances
+			(project "Tail"
+				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/1d5a8e14-62ae-42bc-9423-e5163eea152d"
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)

@@ -348,6 +348,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Polyfuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Polyfuse"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Polyfuse_0_1"
+				(polyline
+					(pts
+						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 2.54)
+					(end 0.762 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1021,6 +1186,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "5A"
+		(exclude_from_sim no)
+		(at 165.1 36.068 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "30635107-43cb-442e-8d8b-1d6cef379801")
+	)
+	(text "5A"
+		(exclude_from_sim no)
+		(at 165.1 93.218 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b7e5d0a2-afcd-4df9-82ee-83e7fb0ee8f4")
+	)
 	(junction
 		(at 101.6 105.41)
 		(diameter 0)
@@ -1195,7 +1380,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 100.33) (xy 195.58 104.14)
+			(xy 185.42 100.33) (xy 185.42 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1212,6 +1397,16 @@
 			(type default)
 		)
 		(uuid "17d3223b-12b5-4cb7-ad31-d01b5ceac687")
+	)
+	(wire
+		(pts
+			(xy 162.56 40.64) (xy 186.69 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a216185-ea43-46e6-811a-e14cef5c6be9")
 	)
 	(wire
 		(pts
@@ -1245,7 +1440,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 97.79) (xy 198.12 97.79)
+			(xy 146.05 97.79) (xy 154.94 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1265,7 +1460,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 95.25) (xy 198.12 95.25)
+			(xy 182.88 95.25) (xy 187.96 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1315,6 +1510,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 97.79) (xy 187.96 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f3c70c5-f789-48f2-b881-d01c1eaa4291")
+	)
+	(wire
+		(pts
 			(xy 125.73 132.08) (xy 146.05 132.08)
 		)
 		(stroke
@@ -1325,7 +1530,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 38.1) (xy 196.85 38.1)
+			(xy 181.61 38.1) (xy 186.69 38.1)
 		)
 		(stroke
 			(width 0)
@@ -1415,7 +1620,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 43.18) (xy 194.31 43.18)
+			(xy 186.69 43.18) (xy 184.15 43.18)
 		)
 		(stroke
 			(width 0)
@@ -1485,7 +1690,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 40.64) (xy 196.85 40.64)
+			(xy 146.05 40.64) (xy 154.94 40.64)
 		)
 		(stroke
 			(width 0)
@@ -1505,7 +1710,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 100.33) (xy 195.58 100.33)
+			(xy 187.96 100.33) (xy 185.42 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1615,7 +1820,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 43.18) (xy 194.31 46.99)
+			(xy 184.15 43.18) (xy 184.15 46.99)
 		)
 		(stroke
 			(width 0)
@@ -1699,7 +1904,7 @@
 	)
 	(hierarchical_label "ICS_SIG"
 		(shape input)
-		(at 193.04 95.25 180)
+		(at 182.88 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1721,7 +1926,7 @@
 	)
 	(hierarchical_label "ICS_SIG"
 		(shape input)
-		(at 191.77 38.1 180)
+		(at 181.61 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1989,7 +2194,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 194.31 46.99 0)
+		(at 184.15 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2000,7 +2205,7 @@
 		(fields_autoplaced yes)
 		(uuid "40e55ea5-3944-4d84-bb6d-8d310e211d45")
 		(property "Reference" "#PWR029"
-			(at 194.31 53.34 0)
+			(at 184.15 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2011,7 +2216,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 194.31 52.07 0)
+			(at 184.15 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2021,7 +2226,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 46.99 0)
+			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2032,7 +2237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 46.99 0)
+			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2043,7 +2248,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 194.31 46.99 0)
+			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2771,6 +2976,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 158.75 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a83254b6-c831-44ba-8d5a-3d52417a284b")
+		(property "Reference" "F3"
+			(at 158.75 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse"
+			(at 158.75 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 158.75 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2da6d7a5-fb6b-48b5-a095-659a3688c8e7")
+		)
+		(pin "2"
+			(uuid "9677533d-154b-4162-8d8a-ec50fd0d83da")
+		)
+		(instances
+			(project "Tail"
+				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
+					(reference "F3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 97.79 109.22 0)
 		(unit 1)
@@ -2864,7 +3150,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 104.14 0)
+		(at 185.42 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2875,7 +3161,7 @@
 		(fields_autoplaced yes)
 		(uuid "b3753bcf-3add-4b7b-be24-f301627fd801")
 		(property "Reference" "#PWR038"
-			(at 195.58 110.49 0)
+			(at 185.42 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2886,7 +3172,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 109.22 0)
+			(at 185.42 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2896,7 +3182,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 104.14 0)
+			(at 185.42 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2907,7 +3193,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 104.14 0)
+			(at 185.42 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2918,7 +3204,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 104.14 0)
+			(at 185.42 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3020,7 +3306,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 201.93 40.64 0)
+		(at 191.77 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3031,7 +3317,7 @@
 		(fields_autoplaced yes)
 		(uuid "bfb7c605-3e71-43fe-aabb-4e952cd6e463")
 		(property "Reference" "J2"
-			(at 204.47 39.3699 0)
+			(at 194.31 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3042,7 +3328,7 @@
 			)
 		)
 		(property "Value" "Elevator"
-			(at 204.47 41.9099 0)
+			(at 194.31 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3053,7 +3339,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 40.64 0)
+			(at 191.77 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3064,7 +3350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 40.64 0)
+			(at 191.77 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3075,7 +3361,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 201.93 40.64 0)
+			(at 191.77 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3098,6 +3384,87 @@
 			(project "Tail"
 				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 158.75 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ca8d564b-2d6d-4816-a3e6-1681cb5c351a")
+		(property "Reference" "F2"
+			(at 158.75 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse"
+			(at 158.75 36.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 158.75 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54690a09-5db7-4229-bf7a-3060e8f492c0")
+		)
+		(pin "2"
+			(uuid "67fd40b0-ca2f-408c-ae71-e1ddb334193d")
+		)
+		(instances
+			(project "Tail"
+				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
+					(reference "F2")
 					(unit 1)
 				)
 			)
@@ -3222,7 +3589,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 203.2 97.79 0)
+		(at 193.04 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3233,7 +3600,7 @@
 		(fields_autoplaced yes)
 		(uuid "ddc23e57-bebf-43e1-b600-447178379fe1")
 		(property "Reference" "J3"
-			(at 205.74 96.5199 0)
+			(at 195.58 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3244,7 +3611,7 @@
 			)
 		)
 		(property "Value" "Rudder"
-			(at 205.74 99.0599 0)
+			(at 195.58 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3255,7 +3622,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 97.79 0)
+			(at 193.04 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3266,7 +3633,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 97.79 0)
+			(at 193.04 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3277,7 +3644,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 203.2 97.79 0)
+			(at 193.04 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

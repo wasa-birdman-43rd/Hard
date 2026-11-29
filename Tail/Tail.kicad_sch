@@ -192,7 +192,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+12V"
+		(symbol "power:+BATT"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -217,7 +217,7 @@
 					)
 				)
 			)
-			(property "Value" "+12V"
+			(property "Value" "+BATT"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -249,7 +249,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(property "Description" "Power symbol creates a global label with name \"+BATT\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -260,7 +260,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "global power"
+			(property "ki_keywords" "global power battery"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -271,7 +271,7 @@
 					)
 				)
 			)
-			(symbol "+12V_0_1"
+			(symbol "+BATT_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -309,7 +309,7 @@
 					)
 				)
 			)
-			(symbol "+12V_1_1"
+			(symbol "+BATT_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -452,6 +452,15 @@
 		(uuid "0367525e-631e-4304-aa1a-529487cd9e60")
 	)
 	(bus_entry
+		(at 181.61 114.3)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10bbb6ad-2428-4c56-aee0-dda0469dcc86")
+	)
+	(bus_entry
 		(at 106.68 91.44)
 		(size 2.54 -2.54)
 		(stroke
@@ -479,6 +488,15 @@
 		(uuid "61361b09-4ff4-4fe5-9d0d-62c28b530a59")
 	)
 	(bus_entry
+		(at 181.61 116.84)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad8124bc-60bf-4da3-a28f-9318960323fb")
+	)
+	(bus_entry
 		(at 106.68 120.65)
 		(size -2.54 2.54)
 		(stroke
@@ -489,7 +507,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 109.22) (xy 96.52 113.03)
+			(xy 99.06 110.49) (xy 99.06 113.03)
 		)
 		(stroke
 			(width 0)
@@ -516,6 +534,16 @@
 			(type default)
 		)
 		(uuid "0258f83d-78c1-4497-9f53-461c1061d79b")
+	)
+	(wire
+		(pts
+			(xy 184.15 111.76) (xy 193.04 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "144bfc38-c3a7-4f41-847d-c398d80e8922")
 	)
 	(bus
 		(pts
@@ -599,6 +627,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 104.14) (xy 193.04 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56c6b224-50bb-41fc-94e5-132ededfca9b")
+	)
+	(wire
+		(pts
 			(xy 115.57 72.39) (xy 120.65 72.39)
 		)
 		(stroke
@@ -616,6 +654,16 @@
 			(type default)
 		)
 		(uuid "57b037e3-27b9-4675-9a28-17d0c5baf4c9")
+	)
+	(bus
+		(pts
+			(xy 181.61 114.3) (xy 181.61 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63dd03fe-8759-4ff9-b31b-6b0c1e3f248d")
 	)
 	(wire
 		(pts
@@ -639,7 +687,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 113.03) (xy 96.52 113.03)
+			(xy 87.63 113.03) (xy 99.06 113.03)
 		)
 		(stroke
 			(width 0)
@@ -656,6 +704,16 @@
 			(type default)
 		)
 		(uuid "b0b10924-a626-4291-bab3-03940a7ac08c")
+	)
+	(bus
+		(pts
+			(xy 106.68 120.65) (xy 181.61 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bae0d162-a96b-4e1f-b8b2-224c65d0bb3a")
 	)
 	(wire
 		(pts
@@ -699,6 +757,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 114.3) (xy 193.04 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e046d46b-100e-48e0-8614-1017cefc090b")
+	)
+	(wire
+		(pts
 			(xy 92.71 106.68) (xy 87.63 106.68)
 		)
 		(stroke
@@ -737,6 +805,16 @@
 		)
 		(uuid "5451fcbd-d314-44da-a054-c955bd107ba3")
 	)
+	(label "I2C_SDA"
+		(at 184.15 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5cac5c47-1fa5-46ec-a677-ed42fcf4aee7")
+	)
 	(label "I2C_SCL"
 		(at 109.22 86.36 0)
 		(effects
@@ -756,6 +834,16 @@
 			(justify right bottom)
 		)
 		(uuid "88b2eb99-22b5-404c-81c3-22c1db63b29c")
+	)
+	(label "I2C_SCL"
+		(at 184.15 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b1167671-eb20-4c00-8a48-d001c166ae4b")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
@@ -922,8 +1010,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 96.52 109.22 0)
+		(lib_id "power:+BATT")
+		(at 99.06 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -932,9 +1020,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ebec9eb1-cef4-4f73-b1f0-bba3574507a8")
+		(uuid "9f59cccd-93c7-40bf-85a4-94f4f7335c9d")
 		(property "Reference" "#PWR041"
-			(at 96.52 113.03 0)
+			(at 99.06 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -944,8 +1032,8 @@
 				)
 			)
 		)
-		(property "Value" "+12V"
-			(at 96.52 104.14 0)
+		(property "Value" "+BATT"
+			(at 99.06 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -955,7 +1043,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 109.22 0)
+			(at 99.06 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -966,7 +1054,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 109.22 0)
+			(at 99.06 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -976,8 +1064,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 96.52 109.22 0)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 99.06 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -988,7 +1076,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "18e07754-34cb-46b5-a072-4d1994614f60")
+			(uuid "3fd9b1d7-31a4-4eb1-9758-c28216195aa9")
 		)
 		(instances
 			(project "Tail"
@@ -1296,8 +1384,8 @@
 		)
 	)
 	(sheet
-		(at 203.2 81.28)
-		(size 27.94 25.4)
+		(at 193.04 100.33)
+		(size 27.94 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1312,7 +1400,7 @@
 		)
 		(uuid "3920a280-9e53-452b-8c19-764361bbb6c7")
 		(property "Sheetname" "Power"
-			(at 203.2 80.5684 0)
+			(at 193.04 99.6184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1322,8 +1410,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
-			(at 203.2 107.2646 0)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 193.04 118.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1331,6 +1419,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 193.04 111.76 180)
+			(uuid "ff96858a-2a92-4de6-ae02-c11808525616")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 193.04 114.3 180)
+			(uuid "2cc49c6c-6471-4399-ad7f-eff2da9a4006")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ST" output
+			(at 193.04 104.14 180)
+			(uuid "f5e62ed2-a45f-434c-8a76-e837e94c40e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
