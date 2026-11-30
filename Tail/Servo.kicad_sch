@@ -3358,7 +3358,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical"
 			(at 191.77 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3641,7 +3641,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical"
 			(at 193.04 97.79 0)
 			(hide yes)
 			(show_name no)
