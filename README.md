@@ -2,15 +2,23 @@
 
 操舵基板の回路図とPCBデータを管理します。設計方針・仕様・試験記録は [Docs](https://github.com/wasa-birdman-43rd/Docs#readme) を参照してください。
 
+## ブランチの使い分け
+
+| ブランチ | 用途 |
+| --- | --- |
+| `main` | リポジトリの案内。設計仕様はDocsを参照 |
+| [`feature/Tail`](https://github.com/wasa-birdman-43rd/Hard/tree/feature/Tail) | TailとCockpitの本番機向けKiCadデータの作業先 |
+| [`archive/bbm-can-steering`](https://github.com/wasa-birdman-43rd/Hard/tree/archive/bbm-can-steering) | 操舵BBMの試作データを参照するための履歴 |
+
 ## 基板を開く
 
 | 対象 | GitHubの場所 | 状態 |
 | --- | --- | --- |
 | Tail操舵基板 | [KiCadプロジェクト](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Tail/Tail.kicad_pro) ／ [親回路図](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Tail/Tail.kicad_sch) | `feature/Tail` で回路図を作業中 |
 | Cockpit操舵基板 | [作業フォルダ](https://github.com/wasa-birdman-43rd/Hard/tree/feature/Tail/Cockpit) | 同じブランチに電源・ESP32コアの作業シートあり。親回路図への階層接続前 |
-| Tail BBM | [旧作業フォルダ](https://github.com/wasa-birdman-43rd/Hard/tree/BBM/CAN-Steering/CAN-Steering/TailBBM) | 発注しない方針。従来の試作データとして参照 |
+| Tail BBM | [旧作業フォルダ](https://github.com/wasa-birdman-43rd/Hard/tree/archive/bbm-can-steering/CAN-Steering/TailBBM) | 発注しない方針。従来の試作データとして参照 |
 
-`main` は資料の案内です。回路を見るときは表の作業ブランチに切り替え、KiCad 10で対象のプロジェクトを開きます。Cockpitの個別シートは作業フォルダ内にあります。
+回路を見るときは、対象のブランチに切り替えてKiCad 10でプロジェクトを開きます。Cockpitの個別シートは作業フォルダ内にあります。
 
 ## 設計資料との照合
 
