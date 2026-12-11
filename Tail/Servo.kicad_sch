@@ -1207,6 +1207,12 @@
 		(uuid "b7e5d0a2-afcd-4df9-82ee-83e7fb0ee8f4")
 	)
 	(junction
+		(at 171.45 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08f83baa-a904-4ec1-b83b-ebbbbff1e902")
+	)
+	(junction
 		(at 101.6 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1253,6 +1259,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b61ad0ac-2271-4d8d-9695-aa91451bc5ec")
+	)
+	(junction
+		(at 170.18 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2e6e3f4-40e3-449f-b07b-76599e7e092f")
 	)
 	(junction
 		(at 97.79 54.61)
@@ -1420,7 +1432,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 40.64) (xy 186.69 40.64)
+			(xy 167.64 40.64) (xy 170.18 40.64)
 		)
 		(stroke
 			(width 0)
@@ -1497,6 +1509,26 @@
 			(type default)
 		)
 		(uuid "3355c3f3-5c86-492c-9003-a76fd5e8e25a")
+	)
+	(wire
+		(pts
+			(xy 170.18 35.56) (xy 170.18 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "342afd89-2960-4d84-925b-20fc32155913")
+	)
+	(wire
+		(pts
+			(xy 170.18 40.64) (xy 186.69 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35dc2397-d00e-4fb9-b7f4-823b04ac2042")
 	)
 	(wire
 		(pts
@@ -1580,7 +1612,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 97.79) (xy 187.96 97.79)
+			(xy 167.64 97.79) (xy 171.45 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1637,6 +1669,16 @@
 			(type default)
 		)
 		(uuid "681b9f08-e474-4b90-bf7a-ec4a4b750a0e")
+	)
+	(wire
+		(pts
+			(xy 171.45 97.79) (xy 187.96 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6954fdbc-9664-4892-a304-c3b5c5329c6d")
 	)
 	(wire
 		(pts
@@ -1707,6 +1749,16 @@
 			(type default)
 		)
 		(uuid "8779928e-f4c8-471e-a419-f41ca9c9af0a")
+	)
+	(wire
+		(pts
+			(xy 171.45 93.98) (xy 171.45 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f8881fa-a292-4a79-8aab-442f3d65bb41")
 	)
 	(wire
 		(pts
@@ -2135,6 +2187,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 170.18 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31ce4da3-f30e-4256-869d-08202ae4e5a1")
+		(property "Reference" "#PWR082"
+			(at 170.18 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ELE_PWR"
+			(at 170.18 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 170.18 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf945909-f72c-4b0b-891f-44f7c4e17b6a")
+		)
+		(instances
+			(project "Tail"
+				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 87.63 68.58 0)
 		(unit 1)
@@ -2207,6 +2337,84 @@
 			(project "Tail"
 				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
 					(reference "#PWR0905")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 171.45 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d27ecb6-1f7a-47e2-aade-f23db8a2b871")
+		(property "Reference" "#PWR081"
+			(at 171.45 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RUD_PWR"
+			(at 171.45 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 171.45 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d58ae9d0-d0b1-46c4-b685-616a0e792f09")
+		)
+		(instances
+			(project "Tail"
+				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
