@@ -1664,7 +1664,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "New_Library_0:TPS7B6950DBVR"
+		(symbol "Tail_Local:TPS7B6950DBVR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1810,6 +1810,13 @@
 							)
 						)
 					)
+				)
+				(pin no_connect line
+					(at -3.81 -2.54 0)
+					(length 0)
+					(hide yes)
+					(name "NC" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
 				)
 			)
 			(embedded_fonts no)
@@ -7465,7 +7472,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 185.42 109.728 90)
 			(hide yes)
 			(show_name no)
@@ -7806,7 +7813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 63.5 44.958 90)
 			(hide yes)
 			(show_name no)
@@ -10101,7 +10108,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 252.73 47.498 90)
 			(hide yes)
 			(show_name no)
@@ -11039,7 +11046,7 @@
 		)
 	)
 	(symbol
-		(lib_id "New_Library_0:TPS7B6950DBVR")
+		(lib_id "Tail_Local:TPS7B6950DBVR")
 		(at 222.25 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -11124,6 +11131,9 @@
 		)
 		(pin "4"
 			(uuid "ea9ffa34-15ac-4a17-abca-ad32c40d0cbe")
+		)
+		(pin "2"
+			(uuid "b32e474f-5599-46d0-b260-07339ddccbed")
 		)
 		(instances
 			(project "Tail"

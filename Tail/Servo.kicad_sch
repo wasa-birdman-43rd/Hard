@@ -2826,7 +2826,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 137.16 96.012 90)
 			(hide yes)
 			(show_name no)
@@ -5292,7 +5292,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 137.16 38.862 90)
 			(hide yes)
 			(show_name no)
