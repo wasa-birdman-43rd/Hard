@@ -2547,7 +2547,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_DPDT_x2"
+		(symbol "Tail_Local:SW_SPDT_SK-12D11VG3"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -2567,7 +2567,7 @@
 					)
 				)
 			)
-			(property "Value" "SW_DPDT_x2"
+			(property "Value" "SK-12D11VG3"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2577,7 +2577,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Tail_Local:SW_SPDT_SK-12D11VG3"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2588,7 +2588,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://akizukidenshi.com/goodsaffix/AKIZUKI-SK-12D11VG3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2599,7 +2599,7 @@
 					)
 				)
 			)
-			(property "Description" "Switch, dual pole double throw, separate symbols"
+			(property "Description" "SPDT horizontal slide switch, Akizuki 115703"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2610,7 +2610,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switch dual-pole double-throw DPDT spdt ON-ON"
+			(property "ki_keywords" "switch single-pole double-throw SPDT ON-ON"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2621,7 +2621,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SW*DPDT*"
+			(property "ki_fp_filters" "SW*SPDT*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2632,7 +2632,7 @@
 					)
 				)
 			)
-			(symbol "SW_DPDT_x2_0_0"
+			(symbol "SW_SPDT_SK-12D11VG3_0_0"
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
@@ -2656,7 +2656,7 @@
 					)
 				)
 			)
-			(symbol "SW_DPDT_x2_0_1"
+			(symbol "SW_SPDT_SK-12D11VG3_0_1"
 				(rectangle
 					(start -3.175 3.81)
 					(end 3.175 -3.81)
@@ -2692,7 +2692,7 @@
 					)
 				)
 			)
-			(symbol "SW_DPDT_x2_1_1"
+			(symbol "SW_SPDT_SK-12D11VG3_1_1"
 				(pin passive line
 					(at 5.08 2.54 180)
 					(length 2.54)
@@ -2740,62 +2740,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SW_DPDT_x2_2_1"
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3478,7 +3422,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "UCD1V221MNL1GS"
+	(text "EMZA250ARA221MHA0G"
 		(exclude_from_sim no)
 		(at 67.056 50.292 0)
 		(effects
@@ -3488,7 +3432,7 @@
 		)
 		(uuid "115256d9-9c05-44e0-b7cc-e07a27735eec")
 	)
-	(text "UCD1V101MCL6GS"
+	(text "EMLA250ADA101MF80G"
 		(exclude_from_sim no)
 		(at 102.362 52.832 0)
 		(effects
@@ -3498,7 +3442,7 @@
 		)
 		(uuid "349f3459-bc48-4520-8dbf-04945f26a85d")
 	)
-	(text "35v\n"
+	(text "25 V\n"
 		(exclude_from_sim no)
 		(at 106.426 46.99 0)
 		(effects
@@ -3508,7 +3452,7 @@
 		)
 		(uuid "5524624b-26ec-4d5a-bc7d-9cc92473d24e")
 	)
-	(text "1.5A"
+	(text "1.5 A hold"
 		(exclude_from_sim no)
 		(at 96.266 37.592 0)
 		(effects
@@ -3528,7 +3472,7 @@
 		)
 		(uuid "abab6ed5-b1ed-4f77-8957-49c8b46b590e")
 	)
-	(text "35v\n"
+	(text "25 V\n"
 		(exclude_from_sim no)
 		(at 74.168 46.99 0)
 		(effects
@@ -6020,7 +5964,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "ICS_5V [G]"
 			(at 57.15 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6031,7 +5975,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -6065,6 +6009,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 53.34 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 53.34 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Green"
 			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -6124,7 +6090,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 94.2848 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -6147,6 +6113,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 95.25 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 95.25 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6205,7 +6182,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 116.5352 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -6228,6 +6205,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 115.57 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96123"
 			(at 115.57 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6797,7 +6785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 119.0752 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6820,6 +6808,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 118.11 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 118.11 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7034,7 +7033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 26.162 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -7057,6 +7056,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 27.94 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22827"
 			(at 27.94 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7114,7 +7124,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRP5030T"
 			(at 175.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7137,6 +7147,17 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 175.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2042118"
 			(at 175.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7274,7 +7295,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 40.132 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -7297,6 +7318,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 41.91 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
 			(at 41.91 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7433,7 +7465,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
 			(at 185.42 109.728 90)
 			(hide yes)
 			(show_name no)
@@ -7456,6 +7488,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 185.42 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C316229"
 			(at 185.42 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7515,7 +7558,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.152 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -7538,6 +7581,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 74.93 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
 			(at 74.93 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7752,7 +7806,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
 			(at 63.5 44.958 90)
 			(hide yes)
 			(show_name no)
@@ -7775,6 +7829,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 63.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C393074"
 			(at 63.5 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7833,7 +7898,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 167.64 42.2148 0)
 			(hide yes)
 			(show_name no)
@@ -7856,6 +7921,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 163.83 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 163.83 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8072,7 +8148,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 84.582 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -8095,6 +8171,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 86.36 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 86.36 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8221,7 +8308,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "VBUS"
+		(property "Value" "VBUS [B]"
 			(at 101.6 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8232,7 +8319,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -8266,6 +8353,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 97.79 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2293"
+			(at 97.79 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Blue"
 			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -8324,7 +8433,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 237.1852 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8347,6 +8456,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 236.22 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 236.22 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8483,7 +8603,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 101.2952 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8506,6 +8626,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 100.33 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96123"
 			(at 100.33 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8564,7 +8695,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 84.582 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -8587,6 +8718,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 86.36 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
 			(at 86.36 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -8669,6 +8811,17 @@
 			)
 		)
 		(property "Description" "Single Schmitt NOT Gate, Low-Voltage CMOS, SOT-23"
+			(at 106.68 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7835"
 			(at 106.68 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8973,7 +9126,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 61.722 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -8996,6 +9149,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 63.5 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
 			(at 63.5 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9044,7 +9208,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "VDD_USB"
+		(property "Value" "USB_3V3 [B]"
 			(at 113.03 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9055,7 +9219,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 109.22 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9089,6 +9253,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2293"
+			(at 109.22 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Blue"
 			(at 109.22 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9148,7 +9334,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 122.682 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -9171,6 +9357,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 124.46 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
 			(at 124.46 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -9385,7 +9582,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 107.442 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -9408,6 +9605,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 109.22 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
 			(at 109.22 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9769,7 +9977,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BAT_SEL"
+		(property "Value" "BAT_SEL [G]"
 			(at 128.27 141.2874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9780,7 +9988,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 124.46 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -9814,6 +10022,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 124.46 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 124.46 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Green"
 			(at 124.46 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -9871,7 +10101,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
 			(at 252.73 47.498 90)
 			(hide yes)
 			(show_name no)
@@ -9894,6 +10124,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 252.73 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C316229"
 			(at 252.73 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10029,7 +10270,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 213.0552 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10052,6 +10293,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 212.09 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14860"
 			(at 212.09 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -10086,7 +10338,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a7ce316-7708-41ef-a133-f2db71104514")
@@ -10112,7 +10364,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical"
 			(at 24.13 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10135,6 +10387,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 24.13 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 24.13 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10183,7 +10446,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BAT"
+		(property "Value" "BAT [G]"
 			(at 24.13 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10194,7 +10457,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 20.32 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10228,6 +10491,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 20.32 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 20.32 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Green"
 			(at 20.32 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10445,7 +10730,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 18.542 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -10468,6 +10753,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 20.32 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
 			(at 20.32 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -10605,7 +10901,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 80.3148 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10628,6 +10924,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 81.28 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 81.28 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10795,6 +11102,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C174327"
+			(at 222.25 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0a783c70-5bfa-46c1-83ef-5dbcf1056f01")
 		)
@@ -10928,7 +11246,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 231.4448 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10951,6 +11269,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 232.41 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1713"
 			(at 232.41 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11077,7 +11406,7 @@
 				)
 			)
 		)
-		(property "Value" "Polyfuse"
+		(property "Value" "1812L150/24MR"
 			(at 91.44 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11087,7 +11416,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
 			(at 86.36 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11111,6 +11440,17 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 91.44 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C142805"
 			(at 91.44 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11443,7 +11783,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 51.562 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -11466,6 +11806,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 53.34 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 53.34 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -11525,7 +11876,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 122.682 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -11548,6 +11899,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 124.46 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
 			(at 124.46 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11639,6 +12001,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1845439"
+			(at 104.14 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5a67ef6e-3450-4128-93a8-25e3b5e2cd2f")
 		)
@@ -11687,7 +12060,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 111.4552 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11710,6 +12083,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 110.49 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96123"
 			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -12001,7 +12385,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 41.6052 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12024,6 +12408,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 40.64 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1592"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -12082,7 +12477,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.782 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -12105,6 +12500,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 162.56 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25961"
 			(at 162.56 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12153,7 +12559,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BUCK"
+		(property "Value" "BUCK [G]"
 			(at 45.72 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12164,7 +12570,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 41.91 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12198,6 +12604,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 41.91 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 41.91 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Green"
 			(at 41.91 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12333,7 +12761,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 172.72 46.482 90)
 			(hide yes)
 			(show_name no)
@@ -12356,6 +12784,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 172.72 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 172.72 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12492,7 +12931,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 58.1152 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -12515,6 +12954,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 57.15 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1592"
 			(at 57.15 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12620,14 +13070,14 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_DPDT_x2")
+		(lib_id "Tail_Local:SW_SPDT_SK-12D11VG3")
 		(at 129.54 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "baa66173-4ead-4341-b160-c9fe0eee0016")
 		(property "Reference" "SW501"
@@ -12640,7 +13090,7 @@
 				)
 			)
 		)
-		(property "Value" "Buck_SW"
+		(property "Value" "SK-12D11VG3"
 			(at 129.794 59.182 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12650,7 +13100,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Tail_Local:SW_SPDT_SK-12D11VG3"
 			(at 129.54 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12661,7 +13111,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/AKIZUKI-SK-12D11VG3.pdf"
 			(at 129.54 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12672,7 +13122,18 @@
 				)
 			)
 		)
-		(property "Description" "Switch, dual pole double throw, separate symbols"
+		(property "Description" "SPDT horizontal slide switch, Akizuki 115703"
+			(at 129.54 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 129.54 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12686,20 +13147,11 @@
 		(pin "2"
 			(uuid "9c73371a-4403-4239-a558-61902c649b53")
 		)
-		(pin "5"
-			(uuid "18e96254-328e-432b-bc3e-967fd208db29")
-		)
-		(pin "4"
-			(uuid "22643c17-16bc-4ff2-951f-a33b82c47325")
-		)
 		(pin "1"
 			(uuid "6abc93c3-c191-4afb-8090-d9e519f4af8d")
 		)
 		(pin "3"
 			(uuid "4494ba11-63ce-42a0-a0a9-e7a559dc8e51")
-		)
-		(pin "6"
-			(uuid "88fff1ca-a771-4325-a9ad-45047573e93a")
 		)
 		(instances
 			(project "Tail"
@@ -12743,7 +13195,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 169.8752 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -12766,6 +13218,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 168.91 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 168.91 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12980,7 +13443,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 106.3752 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13003,6 +13466,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 105.41 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96123"
 			(at 105.41 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -13061,7 +13535,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 135.382 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -13084,6 +13558,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 137.16 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 137.16 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -13143,7 +13628,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 84.582 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -13166,6 +13651,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 86.36 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
 			(at 86.36 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -13224,7 +13720,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 196.5452 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -13247,6 +13743,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 195.58 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1713"
 			(at 195.58 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13339,6 +13846,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C315990"
+			(at 36.83 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e7b8939-8e9a-44fb-af90-818d3c81c4be")
 		)
@@ -13388,7 +13906,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 26.162 127 90)
 			(hide yes)
 			(show_name no)
@@ -13411,6 +13929,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 27.94 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 27.94 127 0)
 			(hide yes)
 			(show_name no)
@@ -13547,7 +14076,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 191.4652 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -13570,6 +14099,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 190.5 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1713"
 			(at 190.5 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13696,7 +14236,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CTRL"
+		(property "Value" "CTRL [G]"
 			(at 34.29 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13707,7 +14247,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 30.48 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13741,6 +14281,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 30.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 30.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Green"
 			(at 30.48 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13800,7 +14362,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 28.702 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -13823,6 +14385,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 30.48 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
 			(at 30.48 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -13904,6 +14477,17 @@
 			)
 		)
 		(property "Description" "4.5-V to 36-V, 3-A synchronous buck converter with 40-µA IQ, SOT-23-6"
+			(at 148.59 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5383002"
 			(at 148.59 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14199,7 +14783,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ELE"
+		(property "Value" "ELE_PWR [G]"
 			(at 78.74 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14210,7 +14794,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 74.93 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -14244,6 +14828,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 74.93 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 74.93 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Green"
 			(at 74.93 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -14720,7 +15326,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2116DRL"
+		(property "Value" "TPS2116DRLR"
 			(at 72.39 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14754,6 +15360,17 @@
 		)
 		(property "Description" "2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8"
 			(at 72.39 114.046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3235557"
+			(at 72.39 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14819,7 +15436,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RUD"
+		(property "Value" "RUD_PWR [G]"
 			(at 90.17 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14830,7 +15447,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 86.36 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -14864,6 +15481,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 86.36 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 86.36 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Green"
 			(at 86.36 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -14945,6 +15584,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 78.74 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2162990"
 			(at 78.74 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15083,7 +15733,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.012 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -15106,6 +15756,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 97.79 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 97.79 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -15164,7 +15825,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 113.9952 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -15187,6 +15848,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 113.03 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14860"
 			(at 113.03 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15235,7 +15907,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "VDD"
+		(property "Value" "VDD [G]"
 			(at 67.31 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15246,7 +15918,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 63.5 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15280,6 +15952,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 63.5 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 63.5 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Green"
 			(at 63.5 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15328,7 +16022,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "USB_SEL"
+		(property "Value" "USB_SEL [B]"
 			(at 128.27 160.3374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15339,7 +16033,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 124.46 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -15373,6 +16067,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 124.46 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2293"
+			(at 124.46 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LED_Color" "Blue"
 			(at 124.46 157.48 0)
 			(hide yes)
 			(show_name no)

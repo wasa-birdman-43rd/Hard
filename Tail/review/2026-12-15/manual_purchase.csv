@@ -1,0 +1,8 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: manual_purchase.csv>
+index,Ref,必要数量/基板1枚,メーカー型番,仕様,購入先候補,URL,注意
+0,J101,1,JST B04B-XASK-1(LF)(SN),XA 4極 2.5mm トップ型 THT,マルツ,https://www.marutsu.co.jp/pc/i/525891/,
+1,"J401, J402",2,JST B03B-XASK-1(LF)(SN),XA 3極 2.5mm トップ型 THT,マルツ,https://www.marutsu.co.jp/pc/i/1557995/,
+2,J501,1,JST B2P-VH(LF)(SN),VH 2極 3.96mm トップ型 THT,マルツ,https://www.marutsu.co.jp/pc/i/2231385/,秋月電子の品番112815も候補: https://akizukidenshi.com/catalog/r/rvhconn
+3,SW501,1,SK-12D11VG3,横操作SPDT ON-ON 30VDC/0.3A THT,秋月電子通商,https://akizukidenshi.com/catalog/g/g115703/,販売コード115703、EN専用、現物照合
+4,U201,1,ESP32-S3-WROOM-1-N16R8,裏面手実装,秋月電子通商,https://akizukidenshi.com/catalog/g/g117256/,販売コード117256、アンテナKeepout・放熱確認

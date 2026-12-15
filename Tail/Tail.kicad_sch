@@ -1689,7 +1689,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "114ac818-9cde-4c57-b462-cd2b37dcd8db")
@@ -1713,7 +1713,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical"
 			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -1736,6 +1736,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 82.55 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -1798,7 +1809,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 107.95 62.738 90)
 			(hide yes)
 			(show_name no)
@@ -1821,6 +1832,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 107.95 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22787"
 			(at 107.95 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1878,7 +1900,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT-23_DBZ_TEX"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 86.36 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -1903,6 +1925,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 86.36 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5736151"
 			(at 86.36 48.26 0)
 			(hide yes)
 			(show_name no)

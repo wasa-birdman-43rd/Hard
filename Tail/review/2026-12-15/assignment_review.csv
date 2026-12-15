@@ -1,0 +1,139 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: assignment_review.csv>
+index,sheet,reference,value,old_footprint,footprint,old_LCSC,LCSC,selected_MPN,status,note,source,assembly,DNP
+0,Tail,CR101,ESD2CAN24DBZRQ1,SOT-23_DBZ_TEX,Package_TO_SOT_SMD:SOT-23,,C5736151,TI ESD2CAN24DBZRQ1,要確認,標準SOT-23に変更、端子照合要,https://www.lcsc.com/product-detail/C5736151.html,PCBA候補,no
+1,Tail,J101,CAN_IF,,Connector_JST:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical,,,JST B04B-XASK-1(LF)(SN),別途購入,THT、実装可否確認／ユーザー指定によりLCSC空欄。manual_purchase.csv参照。,https://www.lcsc.com/product-detail/C264994.html,手実装,no
+2,Tail,R101,120,,Resistor_SMD:R_0603_1608Metric,,C22787,UNI-ROYAL 0603WAF1200T5E 1%,割当済,,https://www.lcsc.com/product-detail/C22787.html,PCBA候補,no
+3,ESP32Core,C201,10uF,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0805_2012Metric,C96446,C1713,Samsung CL21A106KOQNNNE 10µF 16V X5R,要確認,実効容量・電源条件確認,https://www.lcsc.com/product-detail/C1713.html,PCBA候補,no
+4,ESP32Core,C202,100nF,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0603_1608Metric,C1525,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+5,ESP32Core,C203,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+6,ESP32Core,C204,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+7,ESP32Core,C205,100nF,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0603_1608Metric,C1525,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+8,ESP32Core,C206,10uF,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0805_2012Metric,C96446,C1713,Samsung CL21A106KOQNNNE 10µF 16V X5R,要確認,実効容量・電源条件確認,https://www.lcsc.com/product-detail/C1713.html,PCBA候補,no
+9,ESP32Core,C207,10uF,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0805_2012Metric,C96446,C1713,Samsung CL21A106KOQNNNE 10µF 16V X5R,要確認,実効容量・電源条件確認,https://www.lcsc.com/product-detail/C1713.html,PCBA候補,no
+10,ESP32Core,C208,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+11,ESP32Core,C209,100nF,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0603_1608Metric,C1525,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+12,ESP32Core,C210,100nF,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0603_1608Metric,C1525,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+13,ESP32Core,D201,ESD321DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,,C2868952,TI ESD321DPYR,要確認,既存パッケージ維持、極性と端子番号確認,https://www.lcsc.com/product-detail/C2868952.html,PCBA候補,no
+14,ESP32Core,D202,ESD321DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,,C2868952,TI ESD321DPYR,要確認,既存パッケージ維持、極性と端子番号確認,https://www.lcsc.com/product-detail/C2868952.html,PCBA候補,no
+15,ESP32Core,D203,ESD441DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,,C53161160,TI ESD441DPYR,要確認,既存パッケージ維持、極性と端子番号確認,https://www.lcsc.com/product-detail/C53161160.html,PCBA候補,no
+16,ESP32Core,D204,ERROR [R],LED_SMD:LED_0805_2012Metric,LED_SMD:LED_0805_2012Metric,C84256,C84256,NATIONSTAR NCD0805R1 red,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Red、R207=330Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C84256,PCBA候補,no
+17,ESP32Core,D205,STAT [G],LED_SMD:LED_0805_2012Metric,LED_SMD:LED_0805_2012Metric,C2297,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R208=470Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+18,ESP32Core,D206,RESET [Y],LED_SMD:LED_0805_2012Metric,LED_SMD:LED_0805_2012Metric,C2296,C2296,KENTO KT-0805Y yellow,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Yellow、R211=330Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2296,PCBA候補,no
+19,ESP32Core,D207,CAN_EN [G],LED_SMD:LED_0805_2012Metric,LED_SMD:LED_0805_2012Metric,C2296,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R215=470Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+20,ESP32Core,D208,ESD441DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,,C53161160,TI ESD441DPYR,要確認,既存パッケージ維持、極性と端子番号確認,https://www.lcsc.com/product-detail/C53161160.html,PCBA候補,no
+21,ESP32Core,D209,ESD441DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,,C53161160,TI ESD441DPYR,要確認,既存パッケージ維持、極性と端子番号確認,https://www.lcsc.com/product-detail/C53161160.html,PCBA候補,no
+22,ESP32Core,R201,5.1k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0603_1608Metric,C25905,C23186,UNI-ROYAL 0603WAF5101T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23186.html,PCBA候補,no
+23,ESP32Core,R202,5.1k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0603_1608Metric,C25905,C23186,UNI-ROYAL 0603WAF5101T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23186.html,PCBA候補,no
+24,ESP32Core,R203,5.1k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0603_1608Metric,C25905,C23186,UNI-ROYAL 0603WAF5101T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23186.html,PCBA候補,no
+25,ESP32Core,R204,22,,Resistor_SMD:R_0603_1608Metric,,C23345,UNI-ROYAL 0603WAF220JT5E 1%,割当済,,https://www.lcsc.com/product-detail/C23345.html,PCBA候補,no
+26,ESP32Core,R205,22,,Resistor_SMD:R_0603_1608Metric,,C23345,UNI-ROYAL 0603WAF220JT5E 1%,割当済,,https://www.lcsc.com/product-detail/C23345.html,PCBA候補,no
+27,ESP32Core,R206,330,,Resistor_SMD:R_0603_1608Metric,,C23138,UNI-ROYAL 0603WAF3300T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23138.html,PCBA候補,no
+28,ESP32Core,R207,330,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0603_1608Metric,C25117,C23138,UNI-ROYAL 0603WAF3300T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23138.html,PCBA候補,no
+29,ESP32Core,R208,470,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0603_1608Metric,C25117,C23179,UNI-ROYAL 0603WAF4700T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23179.html,PCBA候補,no
+30,ESP32Core,R209,5.1k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0603_1608Metric,C25905,C23186,UNI-ROYAL 0603WAF5101T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23186.html,PCBA候補,no
+31,ESP32Core,R210,47k,,Resistor_SMD:R_0603_1608Metric,,C25819,UNI-ROYAL 0603WAF4702T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25819.html,PCBA候補,no
+32,ESP32Core,R211,330,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0603_1608Metric,C25117,C23138,UNI-ROYAL 0603WAF3300T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23138.html,PCBA候補,no
+33,ESP32Core,R212,47k,,Resistor_SMD:R_0603_1608Metric,,C25819,UNI-ROYAL 0603WAF4702T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25819.html,PCBA候補,no
+34,ESP32Core,R213,10k,,Resistor_SMD:R_0603_1608Metric,,C25804,UNI-ROYAL 0603WAF1002T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25804.html,PCBA候補,no
+35,ESP32Core,R214,10k,,Resistor_SMD:R_0603_1608Metric,,C25804,UNI-ROYAL 0603WAF1002T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25804.html,PCBA候補,no
+36,ESP32Core,R215,470,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0603_1608Metric,C25117,C23179,UNI-ROYAL 0603WAF4700T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23179.html,PCBA候補,no
+37,ESP32Core,SW201,Boot,WOBCLibrary:TVAF06-A020B-R,Button_Switch_SMD:SW_SPST_TL3342,,C2886898,E-Switch TL3342F160QG,要確認,旧タクトスイッチから変更、ケース干渉確認,https://www.lcsc.com/product-detail/C2886898.html,PCBA候補,no
+38,ESP32Core,SW202,RESET_sw,WOBCLibrary:TVAF06-A020B-R,Button_Switch_SMD:SW_SPST_TL3342,,C2886898,E-Switch TL3342F160QG,要確認,旧タクトスイッチから変更、ケース干渉確認,https://www.lcsc.com/product-detail/C2886898.html,PCBA候補,no
+39,ESP32Core,U201,ESP32-S3-WROOM-1-N16R8,RF_Module:ESP32-S3-WROOM-1,RF_Module:ESP32-S3-WROOM-1,,,ESPRESSIF ESP32-S3-WROOM-1-N16R8,別途購入,裏面手実装、LCSC空欄、位置ファイル除外。PCBでB面に反転。,https://akizukidenshi.com/catalog/g/g117256/,手実装,no
+40,ESP32Core,U202,SN74LVC1G14DBV,Package_TO_SOT_SMD:SOT-23-5,Package_TO_SOT_SMD:SOT-23-5,,C7835,TI SN74LVC1G14DBVR,割当済,,https://www.lcsc.com/product-detail/C7835.html,PCBA候補,no
+41,ESP32Core,U203,TPS3823-33DBVR,PCM_Package_TO_SOT_SMD_AKL:SOT-23-5,Package_TO_SOT_SMD:SOT-23-5,C7719,C7719,TI TPS3823-33DBVR,要確認,ユーザー指定でTPS3823へ変更。旧TPS3820のピン互換シンボルを流用。WDT最大2.5s・リセット挙動を検証。,https://www.lcsc.com/product-detail/C7719.html,PCBA候補,no
+42,ESP32Core,U204,AMS1117-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,Package_TO_SOT_SMD:SOT-223-3_TabPin2,C6186,C6186,AMS AMS1117-3.3,要確認,既存維持,https://www.lcsc.com/product-detail/C6186.html,PCBA候補,no
+43,ESP32Core,U205,SN74LVC1G14DBV,Package_TO_SOT_SMD:SOT-23-5,Package_TO_SOT_SMD:SOT-23-5,,C7835,TI SN74LVC1G14DBVR,割当済,,https://www.lcsc.com/product-detail/C7835.html,PCBA候補,no
+44,ESP32Core,U206,TCAN3413DR,SOIC8_D_TEX,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,C22433320,TI TCAN3413DR,要確認,既存Value PTCAN3413DRは変更せず。シンボル端子照合要,https://www.lcsc.com/product-detail/C22433320.html,PCBA候補,no
+45,ESP32Core,USB201,USB4105-GF-A,WOBCLibrary:USB_C_TYPEC-301S-ACP16X7,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C2856766,C3020560,GCT USB4105-GF-A,選定済・要検証,標準ランド・SHシールド端子に変更。GCT固定脚の実装と実装在庫要確認。,https://jlcpcb.com/partdetail/USB4105-GF-A/C3020560,PCBA候補,no
+46,ICS,C301,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+47,ICS,C302,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+48,ICS,C303,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+49,ICS,R301,10k,,Resistor_SMD:R_0603_1608Metric,,C25804,UNI-ROYAL 0603WAF1002T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25804.html,PCBA候補,no
+50,ICS,R302,2.2k,,Resistor_SMD:R_0603_1608Metric,,C4190,UNI-ROYAL 0603WAF2201T5E 1%,割当済,,https://www.lcsc.com/product-detail/C4190.html,PCBA候補,no
+51,ICS,R303,10k,,Resistor_SMD:R_0603_1608Metric,,C25804,UNI-ROYAL 0603WAF1002T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25804.html,PCBA候補,no
+52,ICS,R304,10k,,Resistor_SMD:R_0603_1608Metric,,C25804,UNI-ROYAL 0603WAF1002T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25804.html,PCBA候補,no
+53,ICS,U301,TXU0101DBVR,TXU0101DBVR:IC_TXU0101DBVR,Package_TO_SOT_SMD:SOT-23-6,,C7136368,TI TXU0101DBVR,要確認,標準SOT-23-6,https://www.lcsc.com/product-detail/C7136368.html,PCBA候補,no
+54,ICS,U302,SN74LVC1G97DBVR,Package_TO_SOT_SMD:SOT-23-6,Package_TO_SOT_SMD:SOT-23-6,,C128411,TI SN74LVC1G97DBVR,割当済,,https://www.lcsc.com/product-detail/C128411.html,PCBA候補,no
+55,Power,C501,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+56,Power,C502,10uF,,Capacitor_SMD:C_1206_3216Metric,,C14860,Samsung CL31B106KAHNNNE 10µF 25V X7R,要確認,12.6V系を含む可能性に備え25V品を選択、DCバイアス確認,https://www.lcsc.com/product-detail/C14860.html,PCBA候補,no
+57,Power,C503,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+58,Power,C504,10uF,,Capacitor_SMD:C_0805_2012Metric,,C1713,Samsung CL21A106KOQNNNE 10µF 16V X5R,要確認,実効容量・電源条件確認,https://www.lcsc.com/product-detail/C1713.html,PCBA候補,no
+59,Power,C505,10uF,,Capacitor_SMD:C_0805_2012Metric,,C1713,Samsung CL21A106KOQNNNE 10µF 16V X5R,要確認,実効容量・電源条件確認,https://www.lcsc.com/product-detail/C1713.html,PCBA候補,no
+60,Power,C506,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+61,Power,C507,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+62,Power,C508,1uF,,Capacitor_SMD:C_0603_1608Metric,,C1592,Samsung CL10A105KO8NNNC 1µF 16V X5R,割当済,,https://www.lcsc.com/product-detail/C1592.html,PCBA候補,no
+63,Power,C509,47uF,,Capacitor_SMD:C_1206_3216Metric,,C96123,Samsung CL31A476MPHNNNE 47µF 10V X5R,要確認,TPS2116出力：実効容量・突入電流確認,https://www.lcsc.com/product-detail/C96123.html,PCBA候補,no
+64,Power,C510,47uF,,Capacitor_SMD:C_1206_3216Metric,,C96123,Samsung CL31A476MPHNNNE 47µF 10V X5R,要確認,TPS2116出力：実効容量・突入電流確認,https://www.lcsc.com/product-detail/C96123.html,PCBA候補,no
+65,Power,C511,47uF,,Capacitor_SMD:C_1206_3216Metric,,C96123,Samsung CL31A476MPHNNNE 47µF 10V X5R,要確認,TPS2116出力：実効容量・突入電流確認,https://www.lcsc.com/product-detail/C96123.html,PCBA候補,no
+66,Power,C512,47uF,,Capacitor_SMD:C_1206_3216Metric,,C96123,Samsung CL31A476MPHNNNE 47µF 10V X5R,要確認,TPS2116出力：実効容量・突入電流確認,https://www.lcsc.com/product-detail/C96123.html,PCBA候補,no
+67,Power,C513,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+68,Power,C514,1uF,,Capacitor_SMD:C_0603_1608Metric,,C1592,Samsung CL10A105KO8NNNC 1µF 16V X5R,割当済,,https://www.lcsc.com/product-detail/C1592.html,PCBA候補,no
+69,Power,C515,10uF,,Capacitor_SMD:C_1206_3216Metric,,C14860,Samsung CL31B106KAHNNNE 10µF 25V X7R,要確認,12.6V系を含む可能性に備え25V品を選択、DCバイアス確認,https://www.lcsc.com/product-detail/C14860.html,PCBA候補,no
+70,Power,C516,10uF,,Capacitor_SMD:C_0805_2012Metric,,C1713,Samsung CL21A106KOQNNNE 10µF 16V X5R,要確認,実効容量・電源条件確認,https://www.lcsc.com/product-detail/C1713.html,PCBA候補,no
+71,Power,C517,100nF,,Capacitor_SMD:C_0603_1608Metric,,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+72,Power,C518,220uF,Capacitor_SMD:CP_Elec_8x10,Capacitor_SMD:CP_Elec_8x10,,C2162990,NCC EMZA250ARA221MHA0G 220µF 25V,要確認,汎用標準SMD電解ランド維持、PCBA対象。代替時は極性・寸法・推奨ランド・ESR・リップル・実装在庫を照合。／旧図面の35V・旧MPN注記を現行25V品に訂正。PCBA在庫・代替適合確認。,https://www.lcsc.com/product-detail/C2162990.html,PCBA候補,no
+73,Power,C519,100uF,Capacitor_SMD:CP_Elec_6.3x7.7,Capacitor_SMD:CP_Elec_6.3x7.7,,C1845439,NCC EMLA250ADA101MF80G 100µF 25V,要確認,汎用標準SMD電解ランド維持、PCBA対象。代替時は極性・寸法・推奨ランド・ESR・リップル・実装在庫を照合。／旧図面の35V・旧MPN注記を現行25V品に訂正。PCBA在庫・代替適合確認。,https://www.lcsc.com/product-detail/C1845439.html,PCBA候補,no
+74,Power,D501,SMBJ14A,Diode_SMD:D_SMB,Diode_SMD:D_SMB,,C315990,Littelfuse SMBJ14A,要確認,TVS耐量・クランプ・極性確認,https://www.lcsc.com/product-detail/C315990.html,PCBA候補,no
+75,Power,D502,BAT_SEL [G],,LED_SMD:LED_0805_2012Metric,,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R510=470Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+76,Power,D503,USB_SEL [B],,LED_SMD:LED_0805_2012Metric,,C2293,KENTO KT-0805B blue,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Blue、R512=220Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2293,PCBA候補,no
+77,Power,D504,BAT [G],,LED_SMD:LED_0805_2012Metric,,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R513=3.3kΩ。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+78,Power,D505,CTRL [G],,LED_SMD:LED_0805_2012Metric,,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R514=3.3kΩ。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+79,Power,D506,BUCK [G],,LED_SMD:LED_0805_2012Metric,,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R515=470Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+80,Power,D507,ICS_5V [G],,LED_SMD:LED_0805_2012Metric,,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R516=1kΩ。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+81,Power,D508,VDD [G],,LED_SMD:LED_0805_2012Metric,,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R517=470Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+82,Power,D509,ELE_PWR [G],,LED_SMD:LED_0805_2012Metric,,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R518=3.3kΩ。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+83,Power,D510,RUD_PWR [G],,LED_SMD:LED_0805_2012Metric,,C2297,KENTO KT-0805G green,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Green、R519=3.3kΩ。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2297,PCBA候補,no
+84,Power,D511,VBUS [B],,LED_SMD:LED_0805_2012Metric,,C2293,KENTO KT-0805B blue,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Blue、R520=1kΩ。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2293,PCBA候補,no
+85,Power,D512,USB_3V3 [B],,LED_SMD:LED_0805_2012Metric,,C2293,KENTO KT-0805B blue,色・定数照合済／視認性要試験,GitHub Tail仕様 §14: Blue、R521=220Ω。0805。Vf・輝度・極性は実機確認。,https://jlcpcb.com/partdetail/C2293,PCBA候補,no
+86,Power,F501,1812L150/24MR,,Fuse:Fuse_1812_4532Metric,,C142805,Littelfuse 1812L150/24MR,要確認,暫定：1.5A/24V、温度・故障電流・ランド確認,https://www.lcsc.com/product-detail/C142805.html,PCBA候補,no
+87,Power,J501,3S LiPo,,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,,,JST B2P-VH(LF)(SN),別途購入,THT、向き・電流容量確認／ユーザー指定によりLCSC空欄。manual_purchase.csv参照。,https://www.lcsc.com/product-detail/C160315.html,手実装,no
+88,Power,L501,3.3uH,,Inductor_SMD:L_Bourns_SRP5030T,,C2042118,BOURNS SRP5030TA-3R3M,要確認,仮割当：TAシリーズ推奨ランドと標準Tランドを照合してから配線確定,https://www.lcsc.com/product-detail/C2042118.html,PCBA候補,no
+89,Power,R501,5mΩ,,Resistor_SMD:R_2512_6432Metric,,C393074,TA-I RLP25FEGMR005 5mΩ 3W 1% 50ppm/℃,要確認,主電流経路、推奨ランド・温度・ケルビン接続確認,https://www.lcsc.com/product-detail/C393074.html,PCBA候補,no
+90,Power,R502,10mΩ,,Resistor_SMD:R_2512_6432Metric,,C316229,TA-I RLP25FEER010 10mΩ 2W 1% 50ppm/℃,要確認,10mΩシャントを全て2512同一品に統一。推奨ランド・放熱・ケルビン接続確認,https://www.lcsc.com/product-detail/C316229.html,PCBA候補,no
+91,Power,R503,100k,,Resistor_SMD:R_0603_1608Metric,,C25803,UNI-ROYAL 0603WAF1003T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25803.html,PCBA候補,no
+92,Power,R504,22.1k,,Resistor_SMD:R_0603_1608Metric,,C25961,UNI-ROYAL 0603WAF2212T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25961.html,PCBA候補,no
+93,Power,R505,100k,,Resistor_SMD:R_0603_1608Metric,,C25803,UNI-ROYAL 0603WAF1003T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25803.html,PCBA候補,no
+94,Power,R506,10mΩ,,Resistor_SMD:R_2512_6432Metric,,C316229,TA-I RLP25FEER010 10mΩ 2W 1% 50ppm/℃,要確認,10mΩシャントを全て2512同一品に統一。推奨ランド・放熱・ケルビン接続確認,https://www.lcsc.com/product-detail/C316229.html,PCBA候補,no
+95,Power,R507,180k,,Resistor_SMD:R_0603_1608Metric,,C22827,UNI-ROYAL 0603WAF1803T5E 1%,割当済,,https://www.lcsc.com/product-detail/C22827.html,PCBA候補,no
+96,Power,R508,10k,,Resistor_SMD:R_0603_1608Metric,,C25804,UNI-ROYAL 0603WAF1002T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25804.html,PCBA候補,no
+97,Power,R509,100k,,Resistor_SMD:R_0603_1608Metric,,C25803,UNI-ROYAL 0603WAF1003T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25803.html,PCBA候補,no
+98,Power,R510,470,,Resistor_SMD:R_0603_1608Metric,,C23179,UNI-ROYAL 0603WAF4700T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23179.html,PCBA候補,no
+99,Power,R511,47k,,Resistor_SMD:R_0603_1608Metric,,C25819,UNI-ROYAL 0603WAF4702T5E 1%,割当済,,https://www.lcsc.com/product-detail/C25819.html,PCBA候補,no
+100,Power,R512,220,,Resistor_SMD:R_0603_1608Metric,,C22962,UNI-ROYAL 0603WAF2200T5E 1%,割当済,,https://www.lcsc.com/product-detail/C22962.html,PCBA候補,no
+101,Power,R513,3.3k,,Resistor_SMD:R_0603_1608Metric,,C22978,UNI-ROYAL 0603WAF3301T5E 1%,割当済,,https://www.lcsc.com/product-detail/C22978.html,PCBA候補,no
+102,Power,R514,3.3k,,Resistor_SMD:R_0603_1608Metric,,C22978,UNI-ROYAL 0603WAF3301T5E 1%,割当済,,https://www.lcsc.com/product-detail/C22978.html,PCBA候補,no
+103,Power,R515,470,,Resistor_SMD:R_0603_1608Metric,,C23179,UNI-ROYAL 0603WAF4700T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23179.html,PCBA候補,no
+104,Power,R516,1k,,Resistor_SMD:R_0603_1608Metric,,C21190,UNI-ROYAL 0603WAF1001T5E 1%,割当済,,https://www.lcsc.com/product-detail/C21190.html,PCBA候補,no
+105,Power,R517,470,,Resistor_SMD:R_0603_1608Metric,,C23179,UNI-ROYAL 0603WAF4700T5E 1%,割当済,,https://www.lcsc.com/product-detail/C23179.html,PCBA候補,no
+106,Power,R518,3.3k,,Resistor_SMD:R_0603_1608Metric,,C22978,UNI-ROYAL 0603WAF3301T5E 1%,割当済,,https://www.lcsc.com/product-detail/C22978.html,PCBA候補,no
+107,Power,R519,3.3k,,Resistor_SMD:R_0603_1608Metric,,C22978,UNI-ROYAL 0603WAF3301T5E 1%,割当済,,https://www.lcsc.com/product-detail/C22978.html,PCBA候補,no
+108,Power,R520,1k,,Resistor_SMD:R_0603_1608Metric,,C21190,UNI-ROYAL 0603WAF1001T5E 1%,割当済,,https://www.lcsc.com/product-detail/C21190.html,PCBA候補,no
+109,Power,R521,220,,Resistor_SMD:R_0603_1608Metric,,C22962,UNI-ROYAL 0603WAF2200T5E 1%,割当済,,https://www.lcsc.com/product-detail/C22962.html,PCBA候補,no
+110,Power,SW501,SK-12D11VG3,,Tail_Local:SW_SPDT_SK-12D11VG3,,,JinBeili SK-12D11VG3,別途購入,秋月115703、横型SPDT、EN制御専用。専用ランド・シンボル同梱、現物確認。,https://akizukidenshi.com/catalog/g/g115703/,手実装,no
+111,Power,U501,LMR51420YDDCR,Package_TO_SOT_SMD:SOT-23-6,Package_TO_SOT_SMD:SOT-23-6,,C5383002,TI LMR51420YDDCR,要確認,既存シンボルLMR51430とのピン照合要,https://www.lcsc.com/product-detail/C5383002.html,PCBA候補,no
+112,Power,U502,INA226,Package_SO:VSSOP-10_3x3mm_P0.5mm,Package_SO:VSSOP-10_3x3mm_P0.5mm,C49851,C49851,TI INA226AIDGSR,割当済,,https://www.lcsc.com/product-detail/C49851.html,PCBA候補,no
+113,Power,U503,INA226,Package_SO:VSSOP-10_3x3mm_P0.5mm,Package_SO:VSSOP-10_3x3mm_P0.5mm,C49851,C49851,TI INA226AIDGSR,割当済,,https://www.lcsc.com/product-detail/C49851.html,PCBA候補,no
+114,Power,U504,TPS2116DRLR,Package_TO_SOT_SMD:SOT-583-8,Package_TO_SOT_SMD:SOT-583-8,,C3235557,TI TPS2116DRLR,要確認,小型のためホットエア推奨,https://www.lcsc.com/product-detail/C3235557.html,PCBA候補,no
+115,Power,U505,TPS7B6950DBVR,Package_TO_SOT_SMD:SOT-23-5,Package_TO_SOT_SMD:SOT-23-5,,C174327,TI TPS7B6950DBVR,要確認,既存シンボル端子照合要,https://www.lcsc.com/product-detail/C174327.html,PCBA候補,no
+116,Power,U506,INA226,Package_SO:VSSOP-10_3x3mm_P0.5mm,Package_SO:VSSOP-10_3x3mm_P0.5mm,C49851,C49851,TI INA226AIDGSR,割当済,,https://www.lcsc.com/product-detail/C49851.html,PCBA候補,no
+117,Power,U507,SN74LVC1G14DBV,Package_TO_SOT_SMD:SOT-23-5,Package_TO_SOT_SMD:SOT-23-5,,C7835,TI SN74LVC1G14DBVR,割当済,,https://www.lcsc.com/product-detail/C7835.html,PCBA候補,no
+118,Servo,C401,10uF,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_1206_3216Metric,C19702,C14860,Samsung CL31B106KAHNNNE 10µF 25V X7R,要確認,12.6V系を含む可能性に備え25V品を選択、DCバイアス確認,https://www.lcsc.com/product-detail/C14860.html,PCBA候補,no
+119,Servo,C402,100n,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0603_1608Metric,C1525,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+120,Servo,C403,10uF,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_1206_3216Metric,C19702,C14860,Samsung CL31B106KAHNNNE 10µF 25V X7R,要確認,12.6V系を含む可能性に備え25V品を選択、DCバイアス確認,https://www.lcsc.com/product-detail/C14860.html,PCBA候補,no
+121,Servo,C404,100n,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0603_1608Metric,C1525,C14663,YAGEO CC0603KRX7R9BB104 100nF 50V X7R,割当済,,https://www.lcsc.com/product-detail/C14663.html,PCBA候補,no
+122,Servo,C405,100uF,Capacitor_SMD:CP_Elec_6.3x7.7,Capacitor_SMD:CP_Elec_6.3x7.7,,C1845439,NCC EMLA250ADA101MF80G 100µF 25V,要確認,汎用標準SMD電解ランド維持、PCBA対象。代替時は極性・寸法・推奨ランド・ESR・リップル・実装在庫を照合。／旧図面の35V・旧MPN注記を現行25V品に訂正。PCBA在庫・代替適合確認。,https://www.lcsc.com/product-detail/C1845439.html,PCBA候補,no
+123,Servo,C406,100uF,Capacitor_SMD:CP_Elec_6.3x7.7,Capacitor_SMD:CP_Elec_6.3x7.7,,C1845439,NCC EMLA250ADA101MF80G 100µF 25V,要確認,汎用標準SMD電解ランド維持、PCBA対象。代替時は極性・寸法・推奨ランド・ESR・リップル・実装在庫を照合。／旧図面の35V・旧MPN注記を現行25V品に訂正。PCBA在庫・代替適合確認。,https://www.lcsc.com/product-detail/C1845439.html,PCBA候補,no
+124,Servo,D401,SMBJ14A,Diode_SMD:D_SMB,Diode_SMD:D_SMB,,C315990,Littelfuse SMBJ14A,要確認,TVS耐量・クランプ・極性確認,https://www.lcsc.com/product-detail/C315990.html,PCBA候補,no
+125,Servo,D402,ESD441DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,,C53161160,TI ESD441DPYR,要確認,既存パッケージ維持、極性と端子番号確認,https://www.lcsc.com/product-detail/C53161160.html,PCBA候補,no
+126,Servo,D403,SMBJ14A,Diode_SMD:D_SMB,Diode_SMD:D_SMB,,C315990,Littelfuse SMBJ14A,要確認,TVS耐量・クランプ・極性確認,https://www.lcsc.com/product-detail/C315990.html,PCBA候補,no
+127,Servo,D404,ESD441DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,,C53161160,TI ESD441DPYR,要確認,既存パッケージ維持、極性と端子番号確認,https://www.lcsc.com/product-detail/C53161160.html,PCBA候補,no
+128,Servo,F401,BSMD2920-500-24V,,Fuse:Fuse_2920_7451Metric,,C20539727,BHFUSE BSMD2920-500-24V,選定済・要検証,5A hold/10A trip/24V/40A max fault。温度・故障電流・推奨ランド要確認。,https://jlcpcb.com/partdetail/BHFUSE-BSMD2920_50024V/C20539727,PCBA候補,no
+129,Servo,F402,BSMD2920-500-24V,,Fuse:Fuse_2920_7451Metric,,C20539727,BHFUSE BSMD2920-500-24V,選定済・要検証,5A hold/10A trip/24V/40A max fault。温度・故障電流・推奨ランド要確認。,https://jlcpcb.com/partdetail/BHFUSE-BSMD2920_50024V/C20539727,PCBA候補,no
+130,Servo,J401,Elevator,Connector_JST:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical,Connector_JST:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical,,,JST B03B-XASK-1(LF)(SN),別途購入,THT、実装可否確認／ユーザー指定によりLCSC空欄。manual_purchase.csv参照。,https://www.lcsc.com/product-detail/C265055.html,手実装,no
+131,Servo,J402,Rudder,Connector_JST:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical,Connector_JST:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical,,,JST B03B-XASK-1(LF)(SN),別途購入,THT、実装可否確認／ユーザー指定によりLCSC空欄。manual_purchase.csv参照。,https://www.lcsc.com/product-detail/C265055.html,手実装,no
+132,Servo,R401,10mΩ,Resistor_SMD:R_2010_5025Metric,Resistor_SMD:R_2512_6432Metric,C474229,C316229,TA-I RLP25FEER010 10mΩ 2W 1% 50ppm/℃,要確認,10mΩシャントを全て2512同一品に統一。推奨ランド・放熱・ケルビン接続確認,https://www.lcsc.com/product-detail/C316229.html,PCBA候補,no
+133,Servo,R402,10mΩ,Resistor_SMD:R_2010_5025Metric,Resistor_SMD:R_2512_6432Metric,C474229,C316229,TA-I RLP25FEER010 10mΩ 2W 1% 50ppm/℃,要確認,10mΩシャントを全て2512同一品に統一。推奨ランド・放熱・ケルビン接続確認,https://www.lcsc.com/product-detail/C316229.html,PCBA候補,no
+134,Servo,U401,INA226,Package_SO:VSSOP-10_3x3mm_P0.5mm,Package_SO:VSSOP-10_3x3mm_P0.5mm,C49851,C49851,TI INA226AIDGSR,割当済,,https://www.lcsc.com/product-detail/C49851.html,PCBA候補,no
+135,Servo,U402,INA226,Package_SO:VSSOP-10_3x3mm_P0.5mm,Package_SO:VSSOP-10_3x3mm_P0.5mm,C49851,C49851,TI INA226AIDGSR,割当済,,https://www.lcsc.com/product-detail/C49851.html,PCBA候補,no

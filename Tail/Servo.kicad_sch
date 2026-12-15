@@ -1671,7 +1671,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "35v\n"
+	(text "25 V\n"
 		(exclude_from_sim no)
 		(at 198.12 101.346 0)
 		(effects
@@ -1681,7 +1681,7 @@
 		)
 		(uuid "2306f89a-e874-4795-8978-416a7af3b8b8")
 	)
-	(text "5A"
+	(text "5 A hold"
 		(exclude_from_sim no)
 		(at 165.1 36.068 0)
 		(effects
@@ -1691,7 +1691,7 @@
 		)
 		(uuid "30635107-43cb-442e-8d8b-1d6cef379801")
 	)
-	(text "UCD1V101MCL6GS"
+	(text "EMLA250ADA101MF80G"
 		(exclude_from_sim no)
 		(at 207.264 47.752 0)
 		(effects
@@ -1701,7 +1701,7 @@
 		)
 		(uuid "99677ada-8cb9-4145-93c7-db95343870df")
 	)
-	(text "UCD1V101MCL6GS"
+	(text "EMLA250ADA101MF80G"
 		(exclude_from_sim no)
 		(at 207.518 104.902 0)
 		(effects
@@ -1711,7 +1711,7 @@
 		)
 		(uuid "a2dafff1-47e4-473d-9f1f-b855e105bed0")
 	)
-	(text "35v\n"
+	(text "25 V\n"
 		(exclude_from_sim no)
 		(at 197.866 44.45 0)
 		(effects
@@ -1721,7 +1721,7 @@
 		)
 		(uuid "b5b2352d-a2de-400e-b4d9-dadfacd170b1")
 	)
-	(text "5A"
+	(text "5 A hold"
 		(exclude_from_sim no)
 		(at 165.1 93.218 0)
 		(effects
@@ -2826,7 +2826,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
+		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
 			(at 137.16 96.012 90)
 			(hide yes)
 			(show_name no)
@@ -2859,7 +2859,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474229"
+		(property "LCSC" "C316229"
 			(at 137.16 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3030,6 +3030,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C315990"
+			(at 190.5 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "33db72dc-f851-40ce-9692-bed2bca87942")
 		)
@@ -3180,6 +3191,17 @@
 		)
 		(property "Description" "1500W (10/1000 μs) Unidirectional TVS Diode, VRM = 30.8V (IRM = 0.2 μA at 25°C), VBR = 34.2 ... 37.8V, 'MEV' marking, SMC"
 			(at 179.578 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53161160"
+			(at 184.15 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3588,7 +3610,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 97.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3621,7 +3643,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C14860"
 			(at 97.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3680,7 +3702,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 101.6 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3713,7 +3735,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C14663"
 			(at 101.6 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3873,6 +3895,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 195.58 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1845439"
 			(at 195.58 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4199,6 +4232,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C315990"
+			(at 190.5 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "da49fd5f-1a54-4068-b540-faa23d2acb36")
 		)
@@ -4247,7 +4291,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 101.6 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4280,7 +4324,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C14663"
 			(at 101.6 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4372,6 +4416,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53161160"
+			(at 185.42 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "98a0931d-cd47-4c95-b83c-4ef980abe1f7")
 		)
@@ -4409,7 +4464,7 @@
 				)
 			)
 		)
-		(property "Value" "Polyfuse"
+		(property "Value" "BSMD2920-500-24V"
 			(at 158.75 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4419,7 +4474,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_2920_7451Metric"
 			(at 163.83 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4443,6 +4498,17 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 158.75 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20539727"
 			(at 158.75 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4501,7 +4567,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 97.79 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4534,7 +4600,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C14860"
 			(at 97.79 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4724,7 +4790,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfb7c605-3e71-43fe-aabb-4e952cd6e463")
@@ -4783,6 +4849,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 207.01 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "021fcf76-6bf6-4ed3-90e3-04189231616d")
 		)
@@ -4823,7 +4900,7 @@
 				)
 			)
 		)
-		(property "Value" "Polyfuse"
+		(property "Value" "BSMD2920-500-24V"
 			(at 158.75 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4833,7 +4910,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_2920_7451Metric"
 			(at 163.83 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4857,6 +4934,17 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 158.75 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20539727"
 			(at 158.75 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5007,7 +5095,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ddc23e57-bebf-43e1-b600-447178379fe1")
@@ -5056,6 +5144,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 208.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 208.28 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5193,7 +5292,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
+		(property "Footprint" "Resistor_SMD:R_2512_6432Metric"
 			(at 137.16 38.862 90)
 			(hide yes)
 			(show_name no)
@@ -5226,7 +5325,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474229"
+		(property "LCSC" "C316229"
 			(at 137.16 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5308,6 +5407,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 195.58 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1845439"
 			(at 195.58 104.14 0)
 			(hide yes)
 			(show_name no)
