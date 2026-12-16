@@ -1744,12 +1744,6 @@
 		(uuid "4314c8f8-97a9-460a-bd7d-61b18582ead8")
 	)
 	(junction
-		(at 101.6 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4ceade78-ebe8-4779-8d83-f9df4cd1a286")
-	)
-	(junction
 		(at 146.05 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1858,18 +1852,6 @@
 		(uuid "d2e6e3f4-40e3-449f-b07b-76599e7e092f")
 	)
 	(junction
-		(at 97.79 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d44c21a1-45ee-4acd-9742-5866a808e215")
-	)
-	(junction
-		(at 101.6 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "da415c64-87ca-403b-bafe-3e037a12e719")
-	)
-	(junction
 		(at 115.57 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1880,12 +1862,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e6510c95-94e4-48a7-8222-e7ebde959272")
-	)
-	(junction
-		(at 97.79 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eba50ece-be7b-40ab-8550-110586f8e617")
 	)
 	(junction
 		(at 146.05 40.64)
@@ -1959,7 +1935,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 54.61) (xy 97.79 55.88)
+			(xy 101.6 54.61) (xy 101.6 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1986,16 +1962,6 @@
 			(type default)
 		)
 		(uuid "0ece3e0e-513c-487e-bc14-450dc314a4bc")
-	)
-	(wire
-		(pts
-			(xy 101.6 111.76) (xy 97.79 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f13c804-6d19-42a6-bd28-0412c8c9c9c2")
 	)
 	(wire
 		(pts
@@ -2106,16 +2072,6 @@
 			(type default)
 		)
 		(uuid "2bae205f-34c4-49e1-a245-4bbf945f1098")
-	)
-	(wire
-		(pts
-			(xy 101.6 54.61) (xy 97.79 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cb41d68-4202-47f0-aa7a-a5b71607c0a5")
 	)
 	(wire
 		(pts
@@ -2329,16 +2285,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 48.26) (xy 97.79 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "681b9f08-e474-4b90-bf7a-ec4a4b750a0e")
-	)
-	(wire
-		(pts
 			(xy 171.45 97.79) (xy 203.2 97.79)
 		)
 		(stroke
@@ -2409,7 +2355,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 105.41) (xy 115.57 105.41)
+			(xy 97.79 105.41) (xy 115.57 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2539,16 +2485,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 105.41) (xy 97.79 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c76a5d26-5f63-4b5b-9af5-469a01a2d17f")
-	)
-	(wire
-		(pts
 			(xy 87.63 62.23) (xy 87.63 64.77)
 		)
 		(stroke
@@ -2599,16 +2535,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 105.41) (xy 101.6 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd34b05d-4656-41c0-8fbc-0a1b54f24286")
-	)
-	(wire
-		(pts
 			(xy 195.58 97.79) (xy 195.58 100.33)
 		)
 		(stroke
@@ -2626,16 +2552,6 @@
 			(type default)
 		)
 		(uuid "de00dcb5-37bc-4dde-9845-bdb7e8410a0c")
-	)
-	(wire
-		(pts
-			(xy 97.79 105.41) (xy 101.6 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6f52e3d-c54a-4ea7-8300-b9db1279e053")
 	)
 	(wire
 		(pts
@@ -2699,13 +2615,13 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 48.26) (xy 101.6 48.26)
+			(xy 97.79 105.41) (xy 97.79 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fdcb1ec7-e822-4b2e-b736-bc59dc62f115")
+		(uuid "fba2ba2c-59fa-4186-8d03-9c39c650288e")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape input)
@@ -3579,98 +3495,6 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 97.79 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5341b28d-0f57-4c6f-b1cf-b14a10ffbe3b")
-		(property "Reference" "C401"
-			(at 90.17 50.292 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 89.916 53.086 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 97.79 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 97.79 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 97.79 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14860"
-			(at 97.79 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1268916-cde9-4cc0-8c20-409e4fbfd825")
-		)
-		(pin "2"
-			(uuid "97e6dc11-3640-4d2a-9e18-b9298d171922")
-		)
-		(instances
-			(project "Tail"
-				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
-					(reference "C401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
 		(at 101.6 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -3933,7 +3757,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 97.79 55.88 0)
+		(at 101.6 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3944,7 +3768,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b97e1b3-ee11-4f4d-8844-2837da768c8d")
 		(property "Reference" "#PWR0403"
-			(at 97.79 62.23 0)
+			(at 101.6 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3955,7 +3779,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 97.79 60.96 0)
+			(at 101.6 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3965,7 +3789,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 55.88 0)
+			(at 101.6 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3976,7 +3800,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 55.88 0)
+			(at 101.6 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3987,7 +3811,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 55.88 0)
+			(at 101.6 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4260,7 +4084,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 101.6 109.22 0)
+		(at 97.79 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4270,7 +4094,7 @@
 		(dnp no)
 		(uuid "8b9b4b1c-6e12-4a9c-a3c8-c7456285ba09")
 		(property "Reference" "C404"
-			(at 104.14 107.9563 0)
+			(at 100.33 107.9563 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4281,7 +4105,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 104.14 110.49 0)
+			(at 100.33 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4292,7 +4116,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 101.6 109.22 0)
+			(at 97.79 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4303,7 +4127,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 101.6 109.22 0)
+			(at 97.79 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4314,7 +4138,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 101.6 109.22 0)
+			(at 97.79 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4325,7 +4149,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 101.6 109.22 0)
+			(at 97.79 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4529,98 +4353,6 @@
 			(project "Tail"
 				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
 					(reference "F402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 97.79 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b0ea0c88-48c8-4d16-9a82-3df73810a4ff")
-		(property "Reference" "C403"
-			(at 90.17 107.442 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 89.916 110.236 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 97.79 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 97.79 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 97.79 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14860"
-			(at 97.79 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "23918923-3aff-4207-9f98-4183256408bc")
-		)
-		(pin "2"
-			(uuid "705d2c3b-d3fc-4d58-b5e8-8bb2ee4d8854")
-		)
-		(instances
-			(project "Tail"
-				(path "/2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2/64160662-c9ca-4287-85f2-06547197b550"
-					(reference "C403")
 					(unit 1)
 				)
 			)

@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.2,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -63,13 +63,19 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -206,7 +212,19 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.15,
+        0.2,
+        0.3,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.6,
+        2.0,
+        3.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +251,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.3
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -615,14 +642,86 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LED_Color",
+          "name": "LED_Color",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "説明",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
-      "sort_field": "リファレンス"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -665,7 +764,7 @@
         "uuid": "2d5791fe-df7e-40ec-b46a-04c4fb7eb8b2"
       }
     ],
-    "used_designators": "#PWR5-6,#PWR12,#PWR22-95,#PWR101-106,#PWR136-151,#PWR201-235,#PWR301-313,#PWR401-413,#PWR501-551,#PWR904-909,C1-29,C101-104,C116,C201-211,C301-303,C401-406,C501-519,C901-904,CR1,CR101,D1-23,D201-209,D401-404,D501-512,F1-3,F401-402,F501,J1-4,J101,J401-402,J501,L1,L501,R1-41,R101,R121-122,R201-215,R301-304,R401-402,R501-521,R903-904,SW1-3,SW201-202,SW501,U1-12,U101,U106-108,U201-206,U301-302,U401-402,U501-507,U901-902,USB1,USB201",
+    "used_designators": "#PWR5-6,#PWR12,#PWR22-95,#PWR101-106,#PWR136-151,#PWR201-235,#PWR301-313,#PWR401-413,#PWR501-551,#PWR904-909,C1-29,C101-104,C116,C201-211,C301-303,C401-406,C501-519,C901-904,CR1,CR101,D1-23,D201-209,D401-404,D501-512,F1-3,F401-402,F501,FB501,H101-104,J1-4,J101,J401-402,J501,L1,L501,R1-41,R101,R121-122,R201-215,R301-304,R401-402,R501-521,R903-904,SW1-3,SW201-202,SW501,U1-12,U101,U106-108,U201-206,U301-302,U401-402,U501-507,U901-902,USB1,USB201",
     "variants": []
   },
   "sheets": [
