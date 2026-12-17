@@ -31,7 +31,9 @@ fp-info-cache
 *.xml
 *.csv
 
-# JLCPCB gerber files
+# Manufacturing outputs
+[Pp]roduction/
+[Pp]roduction.zip
 jlcpcb/
 
 *.out
