@@ -76,7 +76,32 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "hole_clearance|176870000|101170000|b98c0517-6d9a-406c-a3fc-6ad51638a3ac|28866c7a-7b5b-4704-a988-8149d9b577e8",
+          ""
+        ],
+        [
+          "hole_clearance|176870000|101170000|c9fdc9ea-18ae-4dde-a920-eed2325950b7|28866c7a-7b5b-4704-a988-8149d9b577e8",
+          ""
+        ],
+        [
+          "hole_clearance|176870000|95070000|e7c834c8-10bd-4992-9a2f-1394c505c72a|726e910f-25bd-4962-95e5-430eda226827",
+          ""
+        ],
+        [
+          "hole_clearance|176870000|95070000|e840bf93-dd72-4889-bb6d-0c9c3abdd04f|726e910f-25bd-4962-95e5-430eda226827",
+          ""
+        ],
+        [
+          "items_not_allowed|141600000|117200000|bf762544-56ba-41e3-b5cb-29389555b898|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "starved_thermal|132762500|72750000|0c583544-5dfe-4388-bf5f-a48b1b9517eb|d90874c2-6aaa-4fb5-82d6-a216c5551f2d|F.Cu",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -162,7 +187,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
