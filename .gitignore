@@ -43,3 +43,48 @@ build/
 
 .pio
 .vscode
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+.envrc
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+desktop.ini
+._*
+.Spotlight-V100/
+.Trashes/
+
+# Editors
+.idea/
+.vs/
+*.swp
+*.swo
+*.swn
+*.suo
+*.user
+
+# Logs and temporary files
+*.log
+*.temp
+.cache/
+tmp/
+
+# Python and Node.js tooling
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
