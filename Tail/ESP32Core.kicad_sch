@@ -5248,16 +5248,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 71.12) (xy 139.7 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2854d05b-52e1-4b1b-9bf2-5125d8ac63b3")
-	)
-	(wire
-		(pts
 			(xy 55.88 59.69) (xy 55.88 64.77)
 		)
 		(stroke
@@ -5345,6 +5335,16 @@
 			(type default)
 		)
 		(uuid "3017de8c-921d-48cb-a6e4-aacd6665f32e")
+	)
+	(wire
+		(pts
+			(xy 231.14 86.36) (xy 233.68 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "316438bd-18a3-4bdf-a1e5-6e178fc319ed")
 	)
 	(wire
 		(pts
@@ -5608,16 +5608,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 77.47) (xy 127 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50f4ea92-7cfb-47d0-ac43-64ea251d3efd")
-	)
-	(wire
-		(pts
 			(xy 77.47 96.52) (xy 77.47 101.6)
 		)
 		(stroke
@@ -5645,6 +5635,16 @@
 			(type default)
 		)
 		(uuid "52b897e6-513c-46ec-8743-c3bb7d2b9ffa")
+	)
+	(wire
+		(pts
+			(xy 233.68 87.63) (xy 242.57 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5390e703-61d8-4598-a1b5-41b72ce9b67a")
 	)
 	(wire
 		(pts
@@ -6098,6 +6098,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 86.36) (xy 233.68 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c88a14c6-1134-4a89-86df-0c5be64c79c2")
+	)
+	(wire
+		(pts
 			(xy 185.42 38.1) (xy 185.42 39.37)
 		)
 		(stroke
@@ -6378,6 +6388,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 76.2) (xy 127 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f83c85d6-bf3c-46e6-aaba-54c3f187e3ff")
+	)
+	(wire
+		(pts
 			(xy 38.1 172.72) (xy 38.1 182.88)
 		)
 		(stroke
@@ -6455,6 +6475,16 @@
 			(justify right bottom)
 		)
 		(uuid "39ec910b-f29f-487d-b533-e77a224e1573")
+	)
+	(label "CAN_STB"
+		(at 242.57 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3bc4cce4-c0fb-4703-bf12-df6434dbeb8a")
 	)
 	(label "CAN_RX"
 		(at 26.67 176.53 0)
@@ -6535,16 +6565,6 @@
 			(justify left bottom)
 		)
 		(uuid "e0756ce7-eda5-4bb1-a7e2-ac40ca9785f9")
-	)
-	(label "CAN_STB"
-		(at 121.92 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f7b267c6-fdc0-4dcb-9ff3-2fbc7dd148cb")
 	)
 	(label "CAN_TX"
 		(at 26.67 173.99 0)
@@ -6703,6 +6723,17 @@
 		)
 		(uuid "6a03d31c-dd1f-4461-9931-98983b90fdb6")
 	)
+	(hierarchical_label "GPIO40"
+		(shape bidirectional)
+		(at 139.7 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6ce88c8e-7b6a-4d71-8d0a-402031773913")
+	)
 	(hierarchical_label "U0TXD{slash}GPIO43"
 		(shape bidirectional)
 		(at 232.41 53.34 0)
@@ -6845,17 +6876,6 @@
 			(justify right)
 		)
 		(uuid "dc1283ba-24f3-4eec-8d40-22ad903eb2d6")
-	)
-	(hierarchical_label "GPIO7{slash}ADC1_CH6"
-		(shape bidirectional)
-		(at 231.14 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e88aae7d-5135-4fc7-a622-526e1b005e8e")
 	)
 	(hierarchical_label "GPIO11"
 		(shape bidirectional)
