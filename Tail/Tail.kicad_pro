@@ -60,10 +60,10 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.1,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
-          "min_thickness": 0.1,
-          "pad_connection": 2,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -91,10 +91,6 @@
         ],
         [
           "hole_clearance|176870000|95070000|e840bf93-dd72-4889-bb6d-0c9c3abdd04f|726e910f-25bd-4962-95e5-430eda226827",
-          ""
-        ],
-        [
-          "items_not_allowed|141600000|117200000|bf762544-56ba-41e3-b5cb-29389555b898|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
