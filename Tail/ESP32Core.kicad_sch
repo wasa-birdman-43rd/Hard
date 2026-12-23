@@ -10263,7 +10263,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2886898"
+		(property "LCSC" "C2886894"
 			(at 238.76 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -12279,7 +12279,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2886898"
+		(property "LCSC" "C2886894"
 			(at 54.61 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12623,7 +12623,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A"
+		(property "Value" "USB4105-GF-A-120"
 			(at 29.21 22.225 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12666,7 +12666,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3020560"
+		(property "LCSC" "C5184243"
 			(at 29.21 41.91 0)
 			(hide yes)
 			(show_name no)

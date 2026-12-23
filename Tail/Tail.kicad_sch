@@ -2155,7 +2155,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD2CAN24DBZRQ1"
+		(property "Value" "ESD2CANFD24DBZRQ1"
 			(at 97.79 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2200,7 +2200,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5736151"
+		(property "LCSC" "C20345392"
 			(at 86.36 48.26 0)
 			(hide yes)
 			(show_name no)

@@ -9375,7 +9375,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1845439"
+		(property "LCSC" "C250945"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21006,7 +21006,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2886898"
+		(property "LCSC" "C2886894"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21964,7 +21964,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2886898"
+		(property "LCSC" "C2886894"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24660,7 +24660,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A"
+		(property "Value" "USB4105-GF-A-120"
 			(at 0 5 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24698,7 +24698,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3020560"
+		(property "LCSC" "C5184243"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30032,7 +30032,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2042118"
+		(property "LCSC" "C189931"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30763,7 +30763,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1845439"
+		(property "LCSC" "C250945"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31178,7 +31178,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD2CAN24DBZRQ1"
+		(property "Value" "ESD2CANFD24DBZRQ1"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "50d16b37-c573-405b-b108-ff4fa8b64776")
@@ -31211,7 +31211,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5736151"
+		(property "LCSC" "C20345392"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32586,7 +32586,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1845439"
+		(property "LCSC" "C250945"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35640,7 +35640,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2162990"
+		(property "LCSC" "C445468"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
