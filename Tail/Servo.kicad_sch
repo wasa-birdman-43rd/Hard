@@ -1681,7 +1681,7 @@
 		)
 		(uuid "2306f89a-e874-4795-8978-416a7af3b8b8")
 	)
-	(text "5 A hold"
+	(text "7 A hold"
 		(exclude_from_sim no)
 		(at 165.1 36.068 0)
 		(effects
@@ -1721,7 +1721,7 @@
 		)
 		(uuid "b5b2352d-a2de-400e-b4d9-dadfacd170b1")
 	)
-	(text "5 A hold"
+	(text "7 A hold"
 		(exclude_from_sim no)
 		(at 165.1 93.218 0)
 		(effects
@@ -4288,7 +4288,7 @@
 				)
 			)
 		)
-		(property "Value" "BSMD2920-500-24V"
+		(property "Value" "BSMD2920L-700-24V"
 			(at 158.75 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4332,7 +4332,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20539727"
+		(property "LCSC" "C48579159"
 			(at 158.75 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4632,7 +4632,7 @@
 				)
 			)
 		)
-		(property "Value" "BSMD2920-500-24V"
+		(property "Value" "BSMD2920L-700-24V"
 			(at 158.75 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4676,7 +4676,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20539727"
+		(property "LCSC" "C48579159"
 			(at 158.75 40.64 0)
 			(hide yes)
 			(show_name no)
