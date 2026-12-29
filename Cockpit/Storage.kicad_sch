@@ -2933,7 +2933,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "104031-0811"
+		(property "Value" "DM3D-SF"
 			(at 257.81 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2944,7 +2944,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Card:microSD_HC_Molex_104031-0811"
+		(property "Footprint" "Cockpit_Local:microSD_HC_Hirose_DM3D-SF_Keepout"
 			(at 241.3 124.46 0)
 			(hide yes)
 			(show_name no)
