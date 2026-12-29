@@ -8561,7 +8561,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1713"
+		(property "LCSC" "C15850"
 			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10137,7 +10137,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1713"
+		(property "LCSC" "C15850"
 			(at 59.69 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11114,7 +11114,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1713"
+		(property "LCSC" "C15850"
 			(at 259.08 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12843,7 +12843,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1713"
+		(property "LCSC" "C15850"
 			(at 237.49 146.05 0)
 			(hide yes)
 			(show_name no)
