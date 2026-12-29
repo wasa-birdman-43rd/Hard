@@ -10227,7 +10227,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2886894"
+		(property "LCSC" "C318884"
 			(at 238.76 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -12171,7 +12171,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2886894"
+		(property "LCSC" "C318884"
 			(at 54.61 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12491,7 +12491,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A-120"
+		(property "Value" "TYPE-C-31-M-12"
 			(at 29.21 22.225 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12523,7 +12523,7 @@
 				)
 			)
 		)
-		(property "Description" "GCT USB 2.0 Type-C receptacle, through-hole shell stakes"
+		(property "Description" "HRO USB 2.0 Type-C receptacle, 16P, on the GCT USB4105 land (GCT USB4105-GF-A-120 also fits)"
 			(at 29.21 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -12534,7 +12534,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5184243"
+		(property "LCSC" "C165948"
 			(at 29.21 41.91 0)
 			(hide yes)
 			(show_name no)

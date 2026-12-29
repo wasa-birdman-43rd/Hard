@@ -8878,7 +8878,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "VBUS [B]"
+		(property "Value" "VBUS [G]"
 			(at 101.6 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8933,7 +8933,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2293"
+		(property "LCSC" "C2297"
 			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -8944,7 +8944,7 @@
 				)
 			)
 		)
-		(property "LED_Color" "Blue"
+		(property "LED_Color" "Green"
 			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9869,7 +9869,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "USB_3V3 [B]"
+		(property "Value" "USB_3V3 [G]"
 			(at 113.03 179.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9924,7 +9924,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2293"
+		(property "LCSC" "C2297"
 			(at 109.22 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9935,7 +9935,7 @@
 				)
 			)
 		)
-		(property "LED_Color" "Blue"
+		(property "LED_Color" "Green"
 			(at 109.22 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13130,7 +13130,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22.1k"
+		(property "Value" "22k"
 			(at 177.8 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13174,7 +13174,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25961"
+		(property "LCSC" "C31850"
 			(at 175.26 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -16686,7 +16686,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "USB_SEL [B]"
+		(property "Value" "USB_SEL [G]"
 			(at 128.27 160.3374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16741,7 +16741,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2293"
+		(property "LCSC" "C2297"
 			(at 124.46 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16752,7 +16752,7 @@
 				)
 			)
 		)
-		(property "LED_Color" "Blue"
+		(property "LED_Color" "Green"
 			(at 124.46 157.48 0)
 			(hide yes)
 			(show_name no)

@@ -10340,7 +10340,7 @@
 				)
 			)
 		)
-		(property "Value" "VBUS [B]"
+		(property "Value" "VBUS [G]"
 			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "2d9f5c0f-17cf-486c-a2b3-b95d6ecb40ed")
@@ -10386,7 +10386,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2293"
+		(property "LCSC" "C2297"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10399,7 +10399,7 @@
 				)
 			)
 		)
-		(property "LED_Color" "Blue"
+		(property "LED_Color" "Green"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18637,7 +18637,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_3V3 [B]"
+		(property "Value" "USB_3V3 [G]"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "b6a81297-b599-49fd-ac57-dd00775b97ca")
@@ -18683,7 +18683,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2293"
+		(property "LCSC" "C2297"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18696,7 +18696,7 @@
 				)
 			)
 		)
-		(property "LED_Color" "Blue"
+		(property "LED_Color" "Green"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22191,7 +22191,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2886894"
+		(property "LCSC" "C318884"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23151,7 +23151,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2886894"
+		(property "LCSC" "C318884"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24847,7 +24847,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A-120"
+		(property "Value" "TYPE-C-31-M-12"
 			(at 0 5 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24872,7 +24872,7 @@
 				)
 			)
 		)
-		(property "Description" "GCT USB 2.0 Type-C receptacle, through-hole shell stakes"
+		(property "Description" "HRO USB 2.0 Type-C receptacle, 16P, on the GCT USB4105 land (GCT USB4105-GF-A-120 also fits)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24885,7 +24885,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5184243"
+		(property "LCSC" "C165948"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36661,7 +36661,7 @@
 				)
 			)
 		)
-		(property "Value" "22.1k"
+		(property "Value" "22k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "e5b99601-4c63-408d-947f-a81b6e2cd955")
@@ -36694,7 +36694,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25961"
+		(property "LCSC" "C31850"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41520,7 +41520,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_SEL [B]"
+		(property "Value" "USB_SEL [G]"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "db7149f5-7847-4059-910b-96270c654ead")
@@ -41566,7 +41566,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2293"
+		(property "LCSC" "C2297"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41579,7 +41579,7 @@
 				)
 			)
 		)
-		(property "LED_Color" "Blue"
+		(property "LED_Color" "Green"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
