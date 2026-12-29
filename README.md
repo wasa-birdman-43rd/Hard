@@ -15,7 +15,7 @@
 | 対象 | GitHubの場所 | 状態 |
 | --- | --- | --- |
 | Tail操舵基板 | [KiCadプロジェクト](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Tail/Tail.kicad_pro) ／ [親回路図](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Tail/Tail.kicad_sch) | `feature/Tail` で回路図を作業中 |
-| Cockpit操舵基板 | [KiCadプロジェクト](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Cockpit/Cockpit.kicad_pro) ／ [親回路図](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Cockpit/Cockpit.kicad_sch) | 同じブランチに回路図の初版と、基板（PCB）の仮配置（未配線）あり |
+| Cockpit操舵基板 | [KiCadプロジェクト](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Cockpit/Cockpit.kicad_pro) ／ [親回路図](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Cockpit/Cockpit.kicad_sch) | 同じブランチに回路図の初版と、基板（PCB）の配線の初版あり（未レビュー・未発注） |
 | Tail BBM | [旧作業フォルダ](https://github.com/wasa-birdman-43rd/Hard/tree/archive/bbm-can-steering/CAN-Steering/TailBBM) | 発注しない方針。従来の試作データとして参照 |
 
 回路を見るときは、対象のブランチに切り替えてKiCad 10でプロジェクトを開きます。
