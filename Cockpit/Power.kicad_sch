@@ -14811,7 +14811,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ14A"
+		(property "Value" "SMBJ13A"
 			(at 96.52 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14855,7 +14855,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C315990"
+		(property "LCSC" "C19077567"
 			(at 93.98 27.94 0)
 			(hide yes)
 			(show_name no)

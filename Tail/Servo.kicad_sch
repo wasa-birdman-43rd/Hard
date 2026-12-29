@@ -3203,7 +3203,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ14A"
+		(property "Value" "SMBJ13A"
 			(at 191.516 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3247,7 +3247,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C315990"
+		(property "LCSC" "C19077567"
 			(at 190.5 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4313,7 +4313,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ14A"
+		(property "Value" "SMBJ13A"
 			(at 192.532 112.776 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4357,7 +4357,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C315990"
+		(property "LCSC" "C19077567"
 			(at 190.5 102.87 0)
 			(hide yes)
 			(show_name no)

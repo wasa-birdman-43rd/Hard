@@ -766,7 +766,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -804,7 +804,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1951,7 +1951,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1989,7 +1989,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3669,7 +3669,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3707,7 +3707,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16855,7 +16855,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16893,7 +16893,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18083,7 +18083,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18121,7 +18121,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19122,7 +19122,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19160,7 +19160,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33727,7 +33727,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33765,7 +33765,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36094,7 +36094,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36132,7 +36132,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36880,7 +36880,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36918,7 +36918,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37664,7 +37664,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 0 1.25 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37702,7 +37702,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41786,7 +41786,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ14A"
+		(property "Value" "SMBJ13A"
 			(at 0 3.1 90)
 			(layer "F.Fab")
 			(uuid "8cd8a72b-1641-4e47-b3c2-138dcdd76bcb")
@@ -41823,7 +41823,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C315990"
+		(property "LCSC" "C19077567"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
