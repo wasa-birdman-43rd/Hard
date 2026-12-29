@@ -46977,6 +46977,62 @@
 		(layer "Edge.Cuts")
 		(uuid "3885442f-660c-40aa-be11-675e716e1533")
 	)
+	(gr_text "BAT_SEL"
+		(at 152.997 95.555 90)
+		(layer "F.SilkS")
+		(uuid "e46656f8-adfd-4558-a558-c4ec3a11a61b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 139.200 129.200 0)
+		(layer "F.SilkS")
+		(uuid "42a4635b-ecde-48d1-9548-02679c35bb36")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "2S 8.4V"
+		(at 140.966 127.626 90)
+		(layer "F.SilkS")
+		(uuid "52cce9a1-c999-4966-9ecf-63231bac0506")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "BUCK"
+		(at 127.154 87.235 0)
+		(layer "F.SilkS")
+		(uuid "30054387-1893-494f-974f-d868f48ee765")
+		(effects
+			(font
+				(size 0.8 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "microSD"
+		(at 130.200 92.700 0)
+		(layer "B.SilkS")
+		(uuid "6ff94505-f52c-4107-8e6a-cfd838e6a598")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "BAT"
 		(at 131.35 116.2 0)
 		(layer "F.SilkS")
@@ -47066,7 +47122,7 @@
 		)
 	)
 	(gr_text "L/H/GND"
-		(at 177.8 88.45 90)
+		(at 177.509 83.919 90)
 		(layer "F.SilkS")
 		(uuid "3373e3fa-f23c-43d2-89fa-c7eb8fbb5148")
 		(effects
@@ -47074,19 +47130,17 @@
 				(size 0.8 0.8)
 				(thickness 0.1)
 			)
-			(justify left bottom)
 		)
 	)
 	(gr_text "L/H/GND"
-		(at 177.8 102.05 90)
+		(at 177.459 98.569 90)
 		(layer "F.SilkS")
-		(uuid "3373e3fa-f23c-43d2-89fa-c7eb8fbb5148")
+		(uuid "f04c483c-b9fb-4448-b56d-b899ad0f3b56")
 		(effects
 			(font
 				(size 0.8 0.8)
 				(thickness 0.1)
 			)
-			(justify left bottom)
 		)
 	)
 	(gr_text "CTRL"
