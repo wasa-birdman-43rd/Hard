@@ -1416,7 +1416,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "47e9072d-a5d6-594c-b29e-be21950694ba")
 		(property "Reference" "J601"
@@ -3200,7 +3200,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6902e6c8-5c6e-5e89-a57f-90c33f56c4ee")
 		(property "Reference" "J602"
@@ -8574,7 +8574,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1378aa62-e11e-53b0-b4d9-af1615b9f0c7")
 		(property "Reference" "J603"
