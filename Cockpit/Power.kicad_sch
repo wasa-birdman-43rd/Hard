@@ -13639,10 +13639,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "f0b41723-6fe5-4ba9-8485-0aba3c6c30f2")
 		(property "Reference" "C518"
 			(at 82.042 48.006 0)
@@ -13699,7 +13699,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C445468"
+		(property "LCSC" ""
 			(at 78.74 49.53 0)
 			(hide yes)
 			(show_name no)
