@@ -2519,7 +2519,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 50.8 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2563,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4303,7 +4303,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 50.8 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4347,7 +4347,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 48.26 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -9014,7 +9014,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 132.08 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9058,7 +9058,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 129.54 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9744,7 +9744,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD321DPYR"
+		(property "Value" "ESD441DPYR"
 			(at 132.08 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9788,7 +9788,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2868952"
+		(property "LCSC" "C53161160"
 			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
