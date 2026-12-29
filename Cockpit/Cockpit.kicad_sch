@@ -1238,10 +1238,6 @@
 		(uuid "9af85a37-b02b-4c02-9936-cfd7da9be5c6")
 	)
 	(no_connect
-		(at 120.65 80.01)
-		(uuid "e3839700-909c-4152-b34b-45800f7fa821")
-	)
-	(no_connect
 		(at 176.53 82.55)
 		(uuid "f8e07cb2-800e-4467-9b58-403b77e15e55")
 	)
@@ -3268,16 +3264,6 @@
 		(pin "GPIO3{slash}ADC1_CH2" bidirectional
 			(at 142.24 106.68 270)
 			(uuid "01080c6f-07c6-4db1-accb-23575ca31ba5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "GPIO6{slash}ADC1_CH5" bidirectional
-			(at 120.65 80.01 180)
-			(uuid "ec6dda3c-6c6f-43e9-9d4c-9fd9ce745b4e")
 			(effects
 				(font
 					(size 1.27 1.27)
