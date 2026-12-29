@@ -43143,6 +43143,18 @@
 			(justify left mirror)
 		)
 	)
+	(gr_text "github.com/wasa-birdman-43rd/Hard"
+		(at 170.9 122.7 0)
+		(layer "B.SilkS")
+		(uuid "e734d1ef-f5e4-4888-a236-8f785870140a")
+		(effects
+			(font
+				(size 1.1 1.0)
+				(thickness 0.16)
+			)
+			(justify left mirror)
+		)
+	)
 	(gr_line
 		(start 149.9 79.4)
 		(end 154.6 84.05)
@@ -65812,7 +65824,8 @@
 	)
 	(group "Back silk logo"
 		(uuid "d4360034-6dc4-4e23-91b3-4347018b1f50")
-		(members "006ffd89-86cd-4cbd-8c14-39b90469997d"
+		(members "e734d1ef-f5e4-4888-a236-8f785870140a"
+			"006ffd89-86cd-4cbd-8c14-39b90469997d"
 			"023fc4e8-c42a-44e3-a83b-6f1ff07a2f5b"
 			"02f49022-ea71-44fd-aed4-8e624df90375"
 			"0305adcb-8e08-404b-a795-a5ef2b5e97f7"
