@@ -3819,7 +3819,7 @@
 		)
 		(uuid "ae0e7f8f-c3c9-54b8-9f4c-ae828390b6d3")
 	)
-	(text "L502: 品番は未定（TI資料の1.1 MHz・5 Vの推奨が4.7 uH）"
+	(text "SRP5030T-4R7M"
 		(exclude_from_sim no)
 		(at 53.34 243.84 0)
 		(effects
@@ -8308,7 +8308,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRP5030T"
 			(at 95.25 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -8341,7 +8341,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2045677"
 			(at 95.25 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -8854,7 +8854,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22793"
 			(at 80.01 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -12972,7 +12972,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C23137"
 			(at 149.86 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -18343,7 +18343,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "未定"
+		(property "Value" "47uF"
 			(at 200.66 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18354,7 +18354,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 198.12 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -18387,7 +18387,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C96123"
 			(at 198.12 226.06 0)
 			(hide yes)
 			(show_name no)

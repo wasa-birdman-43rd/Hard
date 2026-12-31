@@ -2632,7 +2632,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "未定・未確認：\nJ401 SMAの品番。アンテナは認証済みの指定品だけを使う（3 dBi以下）\n  U405のIPEX端子は使わない\nU405 VCCは3.1 V以上（3.5 V以上推奨）。VDDの3.3 Vで足りるか試作で確認\nR403〜R406 実装しない。U405の内部プルアップで起動時は設定モード（送信停止）\nC401 メーカー資料に推奨値の記載なし\nR407・SW401 印ボタンの部品と、基板上か外付けか\nU401・U403・U405のフットプリント、U402のパッケージ\nU403のINTは未接続。ファームで int_en=1、int_od=0 にする（資料6.2）"
+	(text "未確認：\nJ401 アンテナは認証済みの指定品だけを使う（3 dBi以下）。U405のIPEX端子は使わない\nU405 VCCは3.1 V以上（3.5 V以上推奨）。VDDの3.3 Vで足りるか試作で確認\nR403〜R406 実装しない。U405の内部プルアップで起動時は設定モード（送信停止）\nC401 メーカー資料に推奨値の記載なし。100 nFとした\nSW401 基板上に置く案。外付けにするかは未定\nU401 手はんだ（リフロー不可）\nU403のINTは未接続。ファームで int_en=1、int_od=0 にする（資料6.2）"
 		(exclude_from_sim no)
 		(at 200.66 116.84 0)
 		(effects
@@ -4524,7 +4524,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4719,7 +4719,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "未定"
+		(property "Value" "10k"
 			(at 55.88 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4763,7 +4763,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C25804"
 			(at 53.34 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4822,7 +4822,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Measurement_Local:E220-900T22S_DFN-22_16x26mm_P1.27mm"
 			(at 175.26 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5128,7 +5128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 83.82 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5272,7 +5272,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "未定"
+		(property "Value" "TL3342F260QG"
 			(at 67.31 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5283,7 +5283,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
 			(at 71.12 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -5316,7 +5316,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2886894"
 			(at 71.12 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -5441,7 +5441,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TCA9534"
+		(property "Value" "TCA9534PWR"
 			(at 71.12 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5452,7 +5452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5485,7 +5485,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C783615"
 			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5909,7 +5909,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 83.82 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5976,7 +5976,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "未定"
+		(property "Value" "100nF"
 			(at 83.82 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5987,7 +5987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 81.28 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6020,7 +6020,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 81.28 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6572,7 +6572,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Measurement_Local:Sensirion_SDP81x_Tube"
 			(at 71.12 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6605,7 +6605,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C20593415"
 			(at 71.12 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6824,7 +6824,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 83.82 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7306,7 +7306,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMA 未定"
+		(property "Value" "BWSMA-KWE-Z001"
 			(at 226.06 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7317,7 +7317,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:SMA_BAT_Wireless_BWSMA-KWE-Z001"
 			(at 220.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -7350,7 +7350,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C496551"
 			(at 220.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -7670,7 +7670,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Measurement_Local:Bosch_LGA-10_2x2mm_P0.5mm_BMP580"
 			(at 134.62 60.96 0)
 			(hide yes)
 			(show_name no)
