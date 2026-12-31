@@ -3594,7 +3594,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "E220-900T22S_JP_PinsUnverified"
+	(symbol "E220-900T22S_JP"
 		(pin_names
 			(offset 1.016)
 		)
@@ -3604,7 +3604,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 11.43 0)
+			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3613,8 +3613,8 @@
 				)
 			)
 		)
-		(property "Value" "E220-900T22S_JP_PinsUnverified"
-			(at 0 -11.43 0)
+		(property "Value" "E220-900T22S_JP"
+			(at 0 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3634,7 +3634,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://dragon-torch.tech/wp-content/uploads/2024/11/DS241011JA_E220-900T22Sv1_Rev2.1.2.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -3645,7 +3645,7 @@
 				)
 			)
 		)
-		(property "Description" "LoRa。ピン番号は未確認（VER-103）。番号の欄は信号名"
+		(property "Description" "LoRaモジュール E220-900T22S(JP)。ピンはデータシートRev2.1.2の3.1"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -3656,10 +3656,10 @@
 				)
 			)
 		)
-		(symbol "E220-900T22S_JP_PinsUnverified_0_1"
+		(symbol "E220-900T22S_JP_0_1"
 			(rectangle
-				(start -10.16 10.16)
-				(end 10.16 -10.16)
+				(start -15.24 12.7)
+				(end 15.24 -12.7)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -3669,9 +3669,9 @@
 				)
 			)
 		)
-		(symbol "E220-900T22S_JP_PinsUnverified_1_1"
+		(symbol "E220-900T22S_JP_1_1"
 			(pin input line
-				(at -15.24 7.62 0)
+				(at -20.32 7.62 0)
 				(length 5.08)
 				(name "M0"
 					(effects
@@ -3680,7 +3680,7 @@
 						)
 					)
 				)
-				(number "M0"
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3689,7 +3689,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 5.08 0)
+				(at -20.32 5.08 0)
 				(length 5.08)
 				(name "M1"
 					(effects
@@ -3698,7 +3698,7 @@
 						)
 					)
 				)
-				(number "M1"
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3707,7 +3707,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 0 0)
+				(at -20.32 0 0)
 				(length 5.08)
 				(name "RXD"
 					(effects
@@ -3716,7 +3716,7 @@
 						)
 					)
 				)
-				(number "RXD"
+				(number "7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3725,7 +3725,7 @@
 				)
 			)
 			(pin output line
-				(at -15.24 -2.54 0)
+				(at -20.32 -2.54 0)
 				(length 5.08)
 				(name "TXD"
 					(effects
@@ -3734,7 +3734,7 @@
 						)
 					)
 				)
-				(number "TXD"
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3743,7 +3743,7 @@
 				)
 			)
 			(pin output line
-				(at -15.24 -5.08 0)
+				(at -20.32 -5.08 0)
 				(length 5.08)
 				(name "AUX"
 					(effects
@@ -3752,7 +3752,133 @@
 						)
 					)
 				)
-				(number "AUX"
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 7.62 180)
+				(length 5.08)
+				(name "ANT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 2.54 180)
+				(length 5.08)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 0 180)
+				(length 5.08)
+				(name "SWDIO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 20.32 -2.54 180)
+				(length 5.08)
+				(name "SWCLK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 20.32 -5.08 180)
+				(length 5.08)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 20.32 -7.62 180)
+				(length 5.08)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 20.32 -10.16 180)
+				(length 5.08)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3761,7 +3887,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 15.24 270)
+				(at 0 17.78 270)
 				(length 5.08)
 				(name "VCC"
 					(effects
@@ -3770,7 +3896,7 @@
 						)
 					)
 				)
-				(number "VCC"
+				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3779,7 +3905,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -15.24 90)
+				(at -10.16 -17.78 90)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -3788,7 +3914,151 @@
 						)
 					)
 				)
-				(number "GND"
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 -17.78 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -17.78 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -17.78 90)
+				(length 5.08)
+				(name "SWGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -17.78 90)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -17.78 90)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 -17.78 90)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 7.62 -17.78 90)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 10.16 -17.78 90)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
 					(effects
 						(font
 							(size 1.27 1.27)
