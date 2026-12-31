@@ -5,6 +5,129 @@
 	(uuid "5dbd7dc2-f41c-528e-b1af-efa28c35c8f7")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
@@ -1050,36 +1173,18 @@
 		(uuid "2445335f-141f-5dc1-89bf-4d6b94873a0c")
 	)
 	(no_connect
-		(at 176.53 92.71)
-		(uuid "3c7da067-954a-5c9c-ab6c-cf330332cdf8")
-	)
-	(no_connect
-		(at 120.65 95.25)
-		(uuid "5abf500e-2498-5c02-92fd-b1935880f5c0")
-	)
-	(no_connect
-		(at 87.63 127)
-		(uuid "7b2bfa28-e349-5b01-a925-2a5a3520270f")
-	)
-	(no_connect
 		(at 87.63 72.39)
 		(uuid "97265980-0907-581a-ad3e-5bd76b29679b")
 	)
-	(no_connect
-		(at 120.65 100.33)
-		(uuid "9bc050b7-cc2f-5496-90ed-5848e0fa3dd5")
-	)
-	(no_connect
-		(at 176.53 90.17)
-		(uuid "cd021f9b-a4fc-5950-b3a3-3b49c8867722")
-	)
-	(no_connect
-		(at 176.53 82.55)
-		(uuid "d62157c1-0c0c-5da8-8b50-c1ee8695a914")
-	)
-	(no_connect
-		(at 120.65 97.79)
-		(uuid "f9c0e0a0-e47d-5699-b5a2-be82ffb9e288")
+	(wire
+		(pts
+			(xy 200.66 139.7) (xy 215.9 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02b6e38b-4607-5bc1-b92e-df6554fe6a60")
 	)
 	(wire
 		(pts
@@ -1120,6 +1225,16 @@
 			(type default)
 		)
 		(uuid "0b9f5931-b917-57fa-9514-ec8eca537bbf")
+	)
+	(wire
+		(pts
+			(xy 200.66 149.86) (xy 215.9 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c9f94fb-e3d2-5385-9c02-bd7a5b29425a")
 	)
 	(wire
 		(pts
@@ -1173,6 +1288,26 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 144.78) (xy 215.9 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b25c2cf-0b98-5a28-9fd9-bad8e0f82953")
+	)
+	(wire
+		(pts
+			(xy 200.66 129.54) (xy 215.9 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b7100e1-535a-5bce-bef1-92518cd1a98d")
+	)
+	(wire
+		(pts
 			(xy 87.63 69.85) (xy 111.76 69.85)
 		)
 		(stroke
@@ -1190,6 +1325,16 @@
 			(type default)
 		)
 		(uuid "3fa83559-f0f8-5f54-b6ea-52b2ef516016")
+	)
+	(wire
+		(pts
+			(xy 109.22 95.25) (xy 120.65 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41af5e35-1734-5ae9-8db5-696bf15ebb73")
 	)
 	(wire
 		(pts
@@ -1243,6 +1388,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 127) (xy 99.06 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52ee6bff-86a7-5344-a530-2f582fbe7629")
+	)
+	(wire
+		(pts
 			(xy 176.53 87.63) (xy 187.96 87.63)
 		)
 		(stroke
@@ -1260,6 +1415,26 @@
 			(type default)
 		)
 		(uuid "5d101bb6-9008-51bb-9dc3-478578517f2d")
+	)
+	(wire
+		(pts
+			(xy 200.66 137.16) (xy 215.9 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e40c63c-90d4-5722-b6e7-8ad6504ea625")
+	)
+	(wire
+		(pts
+			(xy 176.53 92.71) (xy 190.5 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "613c06f0-072b-58cd-98a5-e4eacd9092b0")
 	)
 	(wire
 		(pts
@@ -1313,6 +1488,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 147.32) (xy 215.9 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "763f362f-7b0f-59ca-b54a-750259a3685f")
+	)
+	(wire
+		(pts
 			(xy 105.41 49.53) (xy 105.41 48.26)
 		)
 		(stroke
@@ -1353,6 +1538,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 100.33) (xy 120.65 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8be65cfe-9222-57bf-999b-679ad09ef8ea")
+	)
+	(wire
+		(pts
 			(xy 114.3 69.85) (xy 120.65 69.85)
 		)
 		(stroke
@@ -1370,6 +1565,16 @@
 			(type default)
 		)
 		(uuid "9430a056-6dc9-5e95-9baa-e64c09a026a5")
+	)
+	(wire
+		(pts
+			(xy 176.53 82.55) (xy 190.5 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "944a207d-c417-5121-a8ec-74930f68d156")
 	)
 	(wire
 		(pts
@@ -1433,6 +1638,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 132.08) (xy 215.9 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab033719-9a3f-5d5b-9719-e8ec3c141e7c")
+	)
+	(wire
+		(pts
 			(xy 87.63 116.84) (xy 99.06 116.84)
 		)
 		(stroke
@@ -1450,6 +1665,16 @@
 			(type default)
 		)
 		(uuid "b4c9864c-bbb8-54b0-988b-ae1649f248ee")
+	)
+	(wire
+		(pts
+			(xy 200.66 154.94) (xy 215.9 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba8f4290-a1c9-5a62-a9a1-2a072cbe736c")
 	)
 	(wire
 		(pts
@@ -1563,6 +1788,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 90.17) (xy 190.5 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5bfbefc-8a06-509b-920e-9a94b4e4098b")
+	)
+	(wire
+		(pts
 			(xy 203.2 63.5) (xy 215.9 63.5)
 		)
 		(stroke
@@ -1590,6 +1825,16 @@
 			(type default)
 		)
 		(uuid "ea85dd19-a6a5-583d-b9b9-6f707fea033c")
+	)
+	(wire
+		(pts
+			(xy 109.22 97.79) (xy 120.65 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eafc4a95-65c0-5fcf-82c1-752ff7b67564")
 	)
 	(wire
 		(pts
@@ -1671,6 +1916,46 @@
 		)
 		(uuid "2931a2af-b10b-5e50-8608-c070b95493c3")
 	)
+	(label "SD_CD_N"
+		(at 99.06 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b6cf562-0b32-5a57-90bb-c966f5eaea29")
+	)
+	(label "I2C_SDA"
+		(at 200.66 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37540627-4e63-5b7f-b1ba-e35e98253577")
+	)
+	(label "LORA_TXD"
+		(at 200.66 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40bdf201-c4d4-5cad-b1b1-7841398f1c9b")
+	)
+	(label "I2C_FLT_SCL"
+		(at 200.66 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "43085ba5-67c2-5f48-94cc-403f0c13f682")
+	)
 	(label "GNSS_RXD"
 		(at 137.16 119.38 0)
 		(effects
@@ -1701,6 +1986,16 @@
 		)
 		(uuid "4b0301af-6a29-503d-bf57-666c7cd3afd6")
 	)
+	(label "SD_CD_N"
+		(at 200.66 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "54b3b784-fabc-5bed-ad31-ba3c976dc0b7")
+	)
 	(label "SD_D0"
 		(at 99.06 119.38 180)
 		(effects
@@ -1711,6 +2006,16 @@
 		)
 		(uuid "56bbc0d3-62af-5c13-a6cd-2fb26d9cec84")
 	)
+	(label "I2C_FLT_SDA"
+		(at 200.66 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5dc61ef7-833f-56f6-b2c4-2e37a7bd146c")
+	)
 	(label "I2C_SCL"
 		(at 109.22 86.36 0)
 		(effects
@@ -1720,6 +2025,16 @@
 			(justify left bottom)
 		)
 		(uuid "6c7a2e6f-5671-5233-aaa4-8f923812a407")
+	)
+	(label "I2C_FLT_SDA"
+		(at 190.5 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "71e21f68-1452-504a-b83d-6cbf7a7c7cdc")
 	)
 	(label "SD_D0"
 		(at 175.26 114.3 180)
@@ -1772,6 +2087,26 @@
 		(uuid "95b7e327-9c39-57de-961f-3586f95e7d75")
 	)
 	(label "I2C_SCL"
+		(at 200.66 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97692bc6-1be0-53f1-ab4c-9fc9c4b4b4e7")
+	)
+	(label "LORA_TXD"
+		(at 109.22 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a28ac4a-a6fb-5183-b71a-080d026374c6")
+	)
+	(label "I2C_SCL"
 		(at 203.2 58.42 0)
 		(effects
 			(font
@@ -1821,6 +2156,16 @@
 		)
 		(uuid "c19697a1-d03a-53bd-a204-9a2c4e6a8348")
 	)
+	(label "LORA_AUX"
+		(at 109.22 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c22a3585-7c97-5f56-a95e-53faacbe4669")
+	)
 	(label "GNSS_TXD"
 		(at 203.2 40.64 0)
 		(effects
@@ -1850,6 +2195,46 @@
 			(justify left bottom)
 		)
 		(uuid "d2fc2932-9094-51f1-be56-9cd584b4a131")
+	)
+	(label "LORA_RXD"
+		(at 109.22 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3ec13c8-bdd7-50d0-84ec-8e04c26b7205")
+	)
+	(label "LORA_AUX"
+		(at 200.66 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de613c31-4410-58c6-89ce-332041487f78")
+	)
+	(label "I2C_FLT_SCL"
+		(at 190.5 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e1e86219-4e31-5837-9457-ad51f9d113c1")
+	)
+	(label "LORA_RXD"
+		(at 200.66 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e7d9c58d-fac7-568f-9ccb-1a32f593f590")
 	)
 	(label "RPM_PROP"
 		(at 187.96 72.39 180)
@@ -2453,6 +2838,84 @@
 			(project "Measurement"
 				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7"
 					(reference "J101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 190.5 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5f2dd31-0da7-5f5d-82d5-69a7c8e87b21")
+		(property "Reference" "TP101"
+			(at 195.58 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U0TXD"
+			(at 201.93 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a07cd83c-9c26-59c2-a1cb-5926fe30ce88")
+		)
+		(instances
+			(project "Measurement"
+				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7"
+					(reference "TP101")
 					(unit 1)
 				)
 			)
@@ -3231,6 +3694,131 @@
 			(project "Measurement"
 				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 215.9 124.46)
+		(size 35.56 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d5d334a7-bad8-5c49-85fc-e6a72c3b5f80")
+		(property "Sheetname" "Sensors"
+			(at 215.9 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensors.kicad_sch"
+			(at 215.9 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C_FLT_SCL" bidirectional
+			(at 215.9 129.54 180)
+			(uuid "b0293df5-806d-5079-9e68-8a084e109b42")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_FLT_SDA" bidirectional
+			(at 215.9 132.08 180)
+			(uuid "38d178ef-35a8-5d95-8bac-d53c21e6f65c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 215.9 137.16 180)
+			(uuid "459df16f-e630-5219-9170-8b329b714cef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 215.9 139.7 180)
+			(uuid "83dd3637-d5fe-5c87-817f-dac3ed362ad1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_TXD" input
+			(at 215.9 144.78 180)
+			(uuid "20cb1e3a-418a-50dc-8b62-285a44295f50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_RXD" output
+			(at 215.9 147.32 180)
+			(uuid "cc7755f5-315a-5292-8cad-191a0d38a791")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_AUX" output
+			(at 215.9 149.86 180)
+			(uuid "6e253a51-9c4c-58f2-bb27-55609642953c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_CD_N" input
+			(at 215.9 154.94 180)
+			(uuid "50be1c53-9a81-5445-8592-281744d31ba0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Measurement"
+				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7"
+					(page "6")
 				)
 			)
 		)
