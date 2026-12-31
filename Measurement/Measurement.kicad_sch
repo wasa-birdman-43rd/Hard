@@ -1070,6 +1070,10 @@
 		(uuid "6b3f1683-8db4-5347-94ee-88e28a8bcd28")
 	)
 	(no_connect
+		(at 87.63 127)
+		(uuid "7b2bfa28-e349-5b01-a925-2a5a3520270f")
+	)
+	(no_connect
 		(at 176.53 87.63)
 		(uuid "87645ee4-7477-52ed-a269-f6b76147c3c9")
 	)
@@ -1100,6 +1104,14 @@
 	(no_connect
 		(at 176.53 100.33)
 		(uuid "f1874968-9718-5a48-8ee0-7d230c918f8e")
+	)
+	(no_connect
+		(at 176.53 97.79)
+		(uuid "f8e7f794-91c0-5d3c-a438-09aa6f0c3fe1")
+	)
+	(no_connect
+		(at 120.65 97.79)
+		(uuid "f9c0e0a0-e47d-5699-b5a2-be82ffb9e288")
 	)
 	(wire
 		(pts
@@ -1183,16 +1195,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 97.79) (xy 187.96 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55d9c6c9-a8cd-58f6-9933-533b8595a9ee")
-	)
-	(wire
-		(pts
 			(xy 116.84 72.39) (xy 120.65 72.39)
 		)
 		(stroke
@@ -1260,16 +1262,6 @@
 			(type default)
 		)
 		(uuid "8289c926-4c59-55b8-bd0d-f2e6f0446f04")
-	)
-	(wire
-		(pts
-			(xy 87.63 127) (xy 99.06 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8353bcd2-18f5-5b5e-93dd-e4e608b7a2d8")
 	)
 	(wire
 		(pts
@@ -1413,26 +1405,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 121.92) (xy 99.06 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7243299-7ea9-54ac-a649-2a6156ed2c60")
-	)
-	(wire
-		(pts
-			(xy 111.76 97.79) (xy 120.65 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d95d471f-002c-59da-a2bd-0170ee98f9cc")
-	)
-	(wire
-		(pts
 			(xy 149.86 111.76) (xy 149.86 106.68)
 		)
 		(stroke
@@ -1461,16 +1433,6 @@
 		)
 		(uuid "fb152e88-bbbf-51f5-97f7-3357eae6a00a")
 	)
-	(label "SD_CD_N"
-		(at 99.06 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "068d2bc4-985c-5c7d-aabc-3f10d2feecb9")
-	)
 	(label "SD_CLK"
 		(at 99.06 114.3 180)
 		(effects
@@ -1480,16 +1442,6 @@
 			(justify right bottom)
 		)
 		(uuid "0ab092f7-dcff-59c6-b2f8-142330fb0553")
-	)
-	(label "SD_D3"
-		(at 111.76 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "14074e60-caaa-5d71-ae6e-90b0c21880d5")
 	)
 	(label "SD_CMD"
 		(at 137.16 114.3 0)
@@ -1531,16 +1483,6 @@
 		)
 		(uuid "56bbc0d3-62af-5c13-a6cd-2fb26d9cec84")
 	)
-	(label "SD_CD_N"
-		(at 187.96 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "63a97f1a-5c6f-531f-a61e-1239b5b886ac")
-	)
 	(label "I2C_SCL"
 		(at 109.22 86.36 0)
 		(effects
@@ -1570,16 +1512,6 @@
 			(justify left bottom)
 		)
 		(uuid "8ab0eefa-d127-5a3e-93dc-b66a9db82978")
-	)
-	(label "SD_D3"
-		(at 99.06 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "91b6da18-cc3e-5840-be4d-c69e042ed9b1")
 	)
 	(label "SD_PWR_EN"
 		(at 99.06 109.22 180)
@@ -2423,16 +2355,6 @@
 		(pin "DAT0" bidirectional
 			(at 87.63 119.38 0)
 			(uuid "3eba6f91-0576-5e37-952e-36d66faee81b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DAT3" bidirectional
-			(at 87.63 121.92 0)
-			(uuid "049c3ff7-da62-5280-a2f9-9784cce5b3b0")
 			(effects
 				(font
 					(size 1.27 1.27)
