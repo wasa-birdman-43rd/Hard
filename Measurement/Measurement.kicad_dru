@@ -1,5 +1,5 @@
 (version 1)
-# E220のANTからSMAまでの50 Ω線．B.CuとIn2のGNDの間隔0.1 mm（εr 4.5）で，計算上の幅は約0.16 mm
+# E220のANTからSMAまでの50 Ω線。JLCPCBの標準4層（JLC04161H-7628、B.CuとIn2のGNDの間隔0.2104 mm、εr 4.4）で、計算上の幅は0.34 mm
 (rule "LoRa antenna 50 ohm"
 	(condition "A.NetName == '/Sensors/LORA_ANT'")
-	(constraint track_width (min 0.15mm) (opt 0.16mm) (max 0.17mm)))
+	(constraint track_width (min 0.33mm) (opt 0.34mm) (max 0.35mm)))
