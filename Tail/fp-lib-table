@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Tail_Local")(type "KiCad")(uri "${KIPRJMOD}/Tail_Local.pretty")(options "")(descr "Tail local library"))
+)

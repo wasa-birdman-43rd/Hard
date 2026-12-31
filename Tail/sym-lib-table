@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Tail_Local")(type "KiCad")(uri "${KIPRJMOD}/Tail_Local.kicad_sym")(options "")(descr "Tail local library"))
+)
