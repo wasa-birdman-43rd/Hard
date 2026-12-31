@@ -11878,7 +11878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "Measurement_Local:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_S1"
 			(at 33.02 41.91 0)
 			(hide yes)
 			(show_name no)
