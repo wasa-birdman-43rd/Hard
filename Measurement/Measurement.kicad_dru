@@ -1,0 +1,5 @@
+(version 1)
+# E220のANTからSMAまでの50 Ω線．B.CuとIn2のGNDの間隔0.1 mm（εr 4.5）で，計算上の幅は約0.16 mm
+(rule "LoRa antenna 50 ohm"
+	(condition "A.NetName == '/Sensors/LORA_ANT'")
+	(constraint track_width (min 0.15mm) (opt 0.16mm) (max 0.17mm)))
