@@ -47974,18 +47974,6 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "Designed by M. Numata"
-		(at 147.7 116.8 0)
-		(layer "B.SilkS")
-		(uuid "341bcafb-4463-4f84-b486-f13e9dfd206c")
-		(effects
-			(font
-				(size 1.1 1)
-				(thickness 0.16)
-			)
-			(justify left mirror)
-		)
-	)
 	(gr_text "github.com/wasa-birdman-43rd/Hard"
 		(at 173.3 122.7 0)
 		(layer "B.SilkS")
