@@ -2213,170 +2213,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2632,7 +2468,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "未確認：\nJ401 アンテナは認証済みの指定品だけを使う（3 dBi以下）。U405のIPEX端子は使わない\nU405 VCCは3.1 V以上（3.5 V以上推奨）。VDDの3.3 Vで足りるか試作で確認\nR403〜R406 実装しない。U405の内部プルアップで起動時は設定モード（送信停止）\nC401 メーカー資料に推奨値の記載なし。100 nFとした\nSW401 基板上に置く案。外付けにするかは未定\nU401 手はんだ（リフロー不可）\nU403のINTは未接続。ファームで int_en=1、int_od=0 にする（資料6.2）"
+	(text "未確認：\nJ401 秋月 102569。アンテナは認証済みの指定品だけを使う（3 dBi以下）。U405のIPEX端子は使わない\nU405 VCCは3.1 V以上（3.5 V以上推奨）。VDDの3.3 Vで足りるか試作で確認\nR403〜R406 実装しない。U405の内部プルアップで起動時は設定モード（送信停止）\nC401 メーカー資料に推奨値の記載なし。100 nFとした\nU401 手はんだ（リフロー不可）\nU403のINTは未接続。ファームで int_en=1、int_od=0 にする（資料6.2）"
 		(exclude_from_sim no)
 		(at 200.66 116.84 0)
 		(effects
@@ -2675,17 +2511,6 @@
 			(justify left bottom)
 		)
 		(uuid "c345361e-f977-54ca-9a41-d73dcc73fc68")
-	)
-	(text "Mark Button"
-		(exclude_from_sim no)
-		(at 38.1 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c556e824-ea6e-52e7-9629-75cdb83a407b")
 	)
 	(text "0x25"
 		(exclude_from_sim no)
@@ -2810,12 +2635,6 @@
 		(uuid "734a25da-9de4-5f46-91d7-db375c87d3bb")
 	)
 	(junction
-		(at 53.34 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "89a77bf5-304a-5b25-8591-2c7f45bc6d84")
-	)
-	(junction
 		(at 238.76 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2868,6 +2687,10 @@
 	(no_connect
 		(at 149.86 55.88)
 		(uuid "305bf682-939b-5c8c-a6b9-82d792ff8692")
+	)
+	(no_connect
+		(at 73.66 129.54)
+		(uuid "49c85563-dbe2-5a80-aa7c-8608715faffe")
 	)
 	(no_connect
 		(at 238.76 60.96)
@@ -2950,16 +2773,6 @@
 			(type default)
 		)
 		(uuid "13d72ffa-abf3-502b-8185-9a495806dc16")
-	)
-	(wire
-		(pts
-			(xy 76.2 179.07) (xy 81.28 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1610c770-b262-5457-8c8a-c45a48f474a1")
 	)
 	(wire
 		(pts
@@ -3393,16 +3206,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 176.53) (xy 53.34 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acb8dfd9-16bf-55bb-85e7-25326c0b513d")
-	)
-	(wire
-		(pts
 			(xy 132.08 76.2) (xy 134.62 76.2)
 		)
 		(stroke
@@ -3460,26 +3263,6 @@
 			(type default)
 		)
 		(uuid "cb18ae29-bc05-5eee-8a54-2e5e23157f12")
-	)
-	(wire
-		(pts
-			(xy 73.66 129.54) (xy 85.09 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb6011b6-e5ca-53cd-bed5-1b9d55d20297")
-	)
-	(wire
-		(pts
-			(xy 38.1 179.07) (xy 53.34 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc4c0e72-8692-5fc6-a729-0298aeacb731")
 	)
 	(wire
 		(pts
@@ -3613,16 +3396,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 179.07) (xy 66.04 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3133166-0231-5a28-b154-29a2aa146ced")
-	)
-	(wire
-		(pts
 			(xy 137.16 45.72) (xy 137.16 35.56)
 		)
 		(stroke
@@ -3661,16 +3434,6 @@
 		)
 		(uuid "1fc4b8ac-a75e-532d-93ce-3959ccfc2f48")
 	)
-	(label "MARK_N"
-		(at 85.09 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "347d39ff-fb16-5e4a-a373-c7312b216984")
-	)
 	(label "I2C_FLT_SDA"
 		(at 45.72 63.5 0)
 		(effects
@@ -3680,16 +3443,6 @@
 			(justify left bottom)
 		)
 		(uuid "3575d2dc-2809-5b43-a00a-de59a5f8a879")
-	)
-	(label "MARK_N"
-		(at 38.1 179.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "649008f7-a08a-56a7-8401-07ea4892fd79")
 	)
 	(label "I2C_FLT_SCL"
 		(at 45.72 58.42 0)
@@ -4698,98 +4451,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 53.34 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3cac53e8-7e1b-5f91-8d6a-90a9f9a2a71a")
-		(property "Reference" "R407"
-			(at 55.88 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 55.88 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 53.34 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 53.34 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 53.34 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "49c8bc2f-d04b-55fe-ae54-39f6452c064e")
-		)
-		(pin "2"
-			(uuid "830b2bc5-161d-5146-ae88-28c2d81f3107")
-		)
-		(instances
-			(project "Measurement"
-				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80"
-					(reference "R407")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Measurement_Local:E220-900T22S_JP")
 		(at 175.26 134.62 0)
 		(unit 1)
@@ -5245,98 +4906,6 @@
 			(project "Measurement"
 				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80"
 					(reference "#PWR0414")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 71.12 179.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6aaee4b0-392a-5f4f-b3fc-605de4d0261e")
-		(property "Reference" "SW401"
-			(at 67.31 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TL3342F260QG"
-			(at 67.31 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 71.12 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 71.12 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2886894"
-			(at 71.12 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2bc0919c-51ad-5bc9-ab57-7dc209024204")
-		)
-		(pin "2"
-			(uuid "07f10e8e-5199-5c9a-8a4a-782589934be2")
-		)
-		(instances
-			(project "Measurement"
-				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80"
-					(reference "SW401")
 					(unit 1)
 				)
 			)
@@ -6870,83 +6439,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VDD")
-		(at 53.34 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9a03e11-e159-5063-95c6-28b9a79122b0")
-		(property "Reference" "#PWR0428"
-			(at 53.34 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 53.34 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 53.34 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bf7d0528-37df-5fa8-82f6-801558658fe3")
-		)
-		(instances
-			(project "Measurement"
-				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80"
-					(reference "#PWR0428")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 147.32 39.37 0)
 		(unit 1)
@@ -7306,7 +6798,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BWSMA-KWE-Z001"
+		(property "Value" "S-037-TGG"
 			(at 226.06 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7317,7 +6809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_BAT_Wireless_BWSMA-KWE-Z001"
+		(property "Footprint" "Measurement_Local:SMA_COSMTEC_S-037-TGG"
 			(at 220.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -7350,7 +6842,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C496551"
+		(property "LCSC" ""
 			(at 220.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -8240,83 +7732,6 @@
 			(project "Measurement"
 				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80"
 					(reference "C405")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 81.28 179.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f861c090-11ec-5e31-b5fa-19bbf5adac03")
-		(property "Reference" "#PWR0429"
-			(at 81.28 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 81.28 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 81.28 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f46a3ac-bf85-5fb1-9258-a3c7727e8f64")
-		)
-		(instances
-			(project "Measurement"
-				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80"
-					(reference "#PWR0429")
 					(unit 1)
 				)
 			)

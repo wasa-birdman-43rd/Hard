@@ -2261,7 +2261,7 @@
 		)
 		(uuid "b9d79e0a-5693-5a17-a26a-6e8b25839139")
 	)
-	(text "仮：F301（0.5 A）はUM982基板の電流を測って決める。R301・R302はEE-SX4009の出力電流を未照合。\nF302〜F305は0.2 A。R303は未接続時の入力固定。\nU301・U302は3.3 V動作、入力は5.5 Vまで（TI資料）。"
+	(text "仮：F301（0.5 A）はUM982基板の電流を測って決める。\nR301・R302はセンサーの5 Vへつなぐ（EE-SX4009の推奨出力電圧は4.5 V以上）。約2.3 mA。\nU301・U302は5 V→3.3 Vのレベル変換を兼ねる（3.3 V動作、入力は5.5 Vまで）。\nR303は未接続時の入力固定。F302〜F305は0.2 A。"
 		(exclude_from_sim no)
 		(at 170.18 38.1 0)
 		(effects
@@ -2632,6 +2632,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 102.87) (xy 96.52 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc904ae3-8f20-537e-af8f-a17edba656e3")
+	)
+	(wire
+		(pts
 			(xy 48.26 76.2) (xy 53.34 76.2)
 		)
 		(stroke
@@ -2659,6 +2669,16 @@
 			(type default)
 		)
 		(uuid "cdf42cfd-43bf-5c06-bc79-5869588c9505")
+	)
+	(wire
+		(pts
+			(xy 96.52 130.81) (xy 96.52 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf7cc1b8-5ff2-5fbd-a101-f13c30cacb4c")
 	)
 	(wire
 		(pts
@@ -2769,6 +2789,26 @@
 			(justify left bottom)
 		)
 		(uuid "57bd6ab4-0bea-507e-aabc-05ea40e9e9de")
+	)
+	(label "PROP_5V"
+		(at 96.52 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5fb9e468-89a2-5014-a6d8-5a36ba4dd2cf")
+	)
+	(label "WIND_5V"
+		(at 96.52 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63d5ff0e-2595-58a3-8469-980eb2c649a7")
 	)
 	(label "ALT_5V"
 		(at 50.8 68.58 0)
@@ -4631,83 +4671,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VDD")
-		(at 96.52 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "71bf12f4-e411-5848-ade6-30a0e8422c8b")
-		(property "Reference" "#PWR0316"
-			(at 96.52 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 96.52 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e901b6c-4ac6-51c8-b886-58d3a80dad6d")
-		)
-		(instances
-			(project "Measurement"
-				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/75e99e41-3b8c-5d84-acc3-24b21e627bf9"
-					(reference "#PWR0316")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 96.52 78.74 0)
 		(unit 1)
@@ -5639,83 +5602,6 @@
 			(project "Measurement"
 				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/75e99e41-3b8c-5d84-acc3-24b21e627bf9"
 					(reference "#PWR0315")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDD")
-		(at 96.52 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ba5af8ac-dc16-5b6d-9d32-ec76ec7d0882")
-		(property "Reference" "#PWR0313"
-			(at 96.52 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 96.52 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c3624a1-ad18-5a7e-97b5-2122c6199f2d")
-		)
-		(instances
-			(project "Measurement"
-				(path "/5dbd7dc2-f41c-528e-b1af-efa28c35c8f7/75e99e41-3b8c-5d84-acc3-24b21e627bf9"
-					(reference "#PWR0313")
 					(unit 1)
 				)
 			)
