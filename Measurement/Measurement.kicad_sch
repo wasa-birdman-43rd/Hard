@@ -1407,7 +1407,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Flight I2C 400 kHz\n2.2k: 約160 pFまで tr≦300 ns（仮。試作で波形を確認）"
+	(text "Flight I2C 400 kHz\n2.2k（仮）: 約64 pFまで tr≦120 ns、約160 pFまで tr≦300 ns\n目標は120 ns以下。試作で波形を確認"
 		(exclude_from_sim no)
 		(at 226.06 91.44 0)
 		(effects

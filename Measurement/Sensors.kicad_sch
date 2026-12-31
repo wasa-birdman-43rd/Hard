@@ -1627,7 +1627,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://dragon-torch.tech/wp-content/uploads/2024/11/DS241011JA_E220-900T22Sv1_Rev2.1.2.pdf"
+			(property "Datasheet" "https://dragon-torch.tech/wp-content/uploads/2024/11/DS241012JA_E220-900T22Xv2_Rev.1.0.2.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1638,7 +1638,7 @@
 					)
 				)
 			)
-			(property "Description" "LoRaモジュール E220-900T22S(JP)。ピンはデータシートRev2.1.2の3.1"
+			(property "Description" "LoRaモジュール E220-900T22S(JP) R2。ピンはデータシート（ver.2.0）Rev.1.0.2の3.1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4811,7 +4811,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "E220-900T22S(JP)"
+		(property "Value" "E220-900T22S(JP) R2"
 			(at 193.04 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4833,7 +4833,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://dragon-torch.tech/wp-content/uploads/2024/11/DS241011JA_E220-900T22Sv1_Rev2.1.2.pdf"
+		(property "Datasheet" "https://dragon-torch.tech/wp-content/uploads/2024/11/DS241012JA_E220-900T22Xv2_Rev.1.0.2.pdf"
 			(at 175.26 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4844,7 +4844,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LoRaモジュール E220-900T22S(JP) R2。ピンはデータシート（ver.2.0）Rev.1.0.2の3.1"
 			(at 175.26 134.62 0)
 			(hide yes)
 			(show_name no)
