@@ -3373,7 +3373,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD441DPYR"
+		(property "Value" "TPD1E05U06DPYR"
 			(at 170.688 49.022 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3417,7 +3417,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C53161160"
+		(property "LCSC" "C436349"
 			(at 184.15 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4497,7 +4497,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD441DPYR"
+		(property "Value" "TPD1E05U06DPYR"
 			(at 172.974 106.426 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4541,7 +4541,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C53161160"
+		(property "LCSC" "C436349"
 			(at 185.42 102.87 0)
 			(hide yes)
 			(show_name no)
