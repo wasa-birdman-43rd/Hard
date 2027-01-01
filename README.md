@@ -8,14 +8,34 @@
 | --- | --- |
 | `main` | リポジトリの案内。設計仕様はDocsを参照 |
 | [`feature/Tail`](https://github.com/wasa-birdman-43rd/Hard/tree/feature/Tail) | TailとCockpitの本番機向けKiCadデータの作業先 |
+| [`feature/Measurement`](https://github.com/wasa-birdman-43rd/Hard/tree/feature/Measurement) | 計測基板のKiCadデータの作業先 |
+| `claude/…` など | 1件の変更のための短い作業用ブランチ。マージしたら使わない |
 | [`archive/bbm-can-steering`](https://github.com/wasa-birdman-43rd/Hard/tree/archive/bbm-can-steering) | 操舵BBMの試作データを参照するための履歴 |
+
+## ブランチの作り方
+
+1. 変えたい基板の作業先（TailとCockpitは `feature/Tail`、計測基板は `feature/Measurement`）の最新を取り込む。
+2. そこから、変更1件ごとに作業用ブランチを作る。名前は、変える内容が分かる短い英語にする（例：`fix/cockpit-usb-label`）。
+3. KiCadで変更し、ERCとDRC（回路図と基板の照合を含む）を通す。残した指摘は、理由をPull Requestに書く。
+4. 1の作業先に向けてPull Requestを出す。`main` には向けない。
+5. 差分を確認してからマージする。マージ済みのブランチには追加せず、次の変更は1からやり直す。
+
+```sh
+git fetch origin
+git switch -c fix/cockpit-usb-label origin/feature/Tail
+```
+
+- 同じ基板のPCBを、2人が別のブランチで同時に直さない。KiCadのファイルは、競合すると手で直しにくい。
+- 製造データ（ガーバー、BOM、CPL）は、マージした後の作業先から書き出す。発注したら、使ったコミットを記録する。
+- `main` は案内だけを置く。READMEを直すときは、`main` と作業先の両方に入れる。
 
 ## 基板を開く
 
 | 対象 | GitHubの場所 | 状態 |
 | --- | --- | --- |
-| Tail操舵基板 | [KiCadプロジェクト](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Tail/Tail.kicad_pro) ／ [親回路図](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Tail/Tail.kicad_sch) | `feature/Tail` で回路図を作業中 |
-| Cockpit操舵基板 | [KiCadプロジェクト](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Cockpit/Cockpit.kicad_pro) ／ [親回路図](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Cockpit/Cockpit.kicad_sch) | 同じブランチに回路図の初版と、基板（PCB）の配線の初版あり（未レビュー・未発注） |
+| Tail操舵基板 | [KiCadプロジェクト](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Tail/Tail.kicad_pro) ／ [親回路図](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Tail/Tail.kicad_sch) | `feature/Tail` に回路図とPCBあり（未発注） |
+| Cockpit操舵基板 | [KiCadプロジェクト](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Cockpit/Cockpit.kicad_pro) ／ [親回路図](https://github.com/wasa-birdman-43rd/Hard/blob/feature/Tail/Cockpit/Cockpit.kicad_sch) | `feature/Tail` に回路図とPCBあり（未発注） |
+| 計測基板 | [作業フォルダ](https://github.com/wasa-birdman-43rd/Hard/tree/feature/Measurement/Measurement) | `feature/Measurement` で作業中（未発注） |
 | Tail BBM | [旧作業フォルダ](https://github.com/wasa-birdman-43rd/Hard/tree/archive/bbm-can-steering/CAN-Steering/TailBBM) | 発注しない方針。従来の試作データとして参照 |
 
 回路を見るときは、対象のブランチに切り替えてKiCad 10でプロジェクトを開きます。
