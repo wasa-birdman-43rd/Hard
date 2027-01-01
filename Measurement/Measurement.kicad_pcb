@@ -14227,7 +14227,7 @@
 		(path "/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80/a44f7a60-ac67-580f-938e-2142b2619f93")
 		(sheetname "/Sensors/")
 		(sheetfile "Sensors.kicad_sch")
-		(attr smd dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -35065,7 +35065,7 @@
 		(path "/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80/7e8f8363-60c9-5924-80b8-84d515c60945")
 		(sheetname "/Sensors/")
 		(sheetfile "Sensors.kicad_sch")
-		(attr smd dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -38231,7 +38231,7 @@
 		(path "/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80/efa7e25f-eb15-589c-ab70-adffd0cfcefa")
 		(sheetname "/Sensors/")
 		(sheetfile "Sensors.kicad_sch")
-		(attr smd dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -42224,7 +42224,7 @@
 		(path "/d5d334a7-bad8-5c49-85fc-e6a72c3b5f80/e653e07e-b7f2-5692-bd0c-3539abc54b3e")
 		(sheetname "/Sensors/")
 		(sheetfile "Sensors.kicad_sch")
-		(attr smd dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
