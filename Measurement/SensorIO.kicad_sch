@@ -3761,7 +3761,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "48ba600d-a786-553b-ac83-99ac424a41e5")
 		(property "Reference" "J303"
@@ -3819,7 +3819,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C491707"
+		(property "LCSC" ""
 			(at 43.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4324,7 +4324,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "601e4524-821a-57e8-af7e-858ceac57290")
 		(property "Reference" "J305"
@@ -4382,7 +4382,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C491724"
+		(property "LCSC" ""
 			(at 43.18 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -4771,7 +4771,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "74167f49-b552-5222-a581-3016db3c8662")
 		(property "Reference" "J301"
@@ -4829,7 +4829,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C263755"
+		(property "LCSC" ""
 			(at 43.18 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4876,7 +4876,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7b046151-1767-5bfd-af10-939e3e7e187e")
 		(property "Reference" "J304"
@@ -4934,7 +4934,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C491707"
+		(property "LCSC" ""
 			(at 43.18 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5359,7 +5359,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a567c0b3-8b98-59f8-8eb4-1ee8f66df4ca")
 		(property "Reference" "J302"
@@ -5417,7 +5417,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C265396"
+		(property "LCSC" ""
 			(at 43.18 73.66 0)
 			(hide yes)
 			(show_name no)

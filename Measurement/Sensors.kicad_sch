@@ -6116,7 +6116,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b6613f16-1b68-5069-bf89-e1b2b4d64166")
 		(property "Reference" "U401"
@@ -6174,7 +6174,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20593415"
+		(property "LCSC" ""
 			(at 71.12 60.96 0)
 			(hide yes)
 			(show_name no)
