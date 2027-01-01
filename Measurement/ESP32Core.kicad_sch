@@ -12447,7 +12447,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD441DPYR"
+		(property "Value" "TPD1E05U06DPYR"
 			(at 39.878 61.468 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12491,7 +12491,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C53161160"
+		(property "LCSC" "C436349"
 			(at 48.26 55.88 0)
 			(hide yes)
 			(show_name no)

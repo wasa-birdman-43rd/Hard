@@ -3915,7 +3915,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD441DPYR"
+		(property "Value" "TPD1E05U06DPYR"
 			(at 0 1.25 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3953,7 +3953,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C53161160"
+		(property "LCSC" "C436349"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
