@@ -6,7 +6,7 @@
 
 | ブランチ | 用途 |
 | --- | --- |
-| `main` | リポジトリの案内。設計仕様はDocsを参照 |
+| `main` | リポジトリの案内と[リリースノート](https://github.com/wasa-birdman-43rd/Hard/blob/main/CHANGELOG.md)。設計仕様はDocsを参照 |
 | [`feature/Tail`](https://github.com/wasa-birdman-43rd/Hard/tree/feature/Tail) | TailとCockpitの本番機向けKiCadデータの作業先 |
 | [`feature/Measurement`](https://github.com/wasa-birdman-43rd/Hard/tree/feature/Measurement) | 計測基板のKiCadデータの作業先 |
 | `claude/…` など | 1件の変更のための短い作業用ブランチ。マージしたら使わない |
@@ -26,8 +26,9 @@ git switch -c fix/cockpit-usb-label origin/feature/Tail
 ```
 
 - 同じ基板のPCBを、2人が別のブランチで同時に直さない。KiCadのファイルは、競合すると手で直しにくい。
-- 製造データ（ガーバー、BOM、CPL）は、マージした後の作業先から書き出す。発注したら、使ったコミットを記録する。
-- `main` は案内だけを置く。READMEを直すときは、`main` と作業先の両方に入れる。
+- 製造データ（ガーバー、BOM、CPL）は、マージした後の作業先から書き出す。発注したら、使ったコミットをリリースノートに記録する。
+- 使う人に関係することを変えたら、`main` の[リリースノート](https://github.com/wasa-birdman-43rd/Hard/blob/main/CHANGELOG.md)に1行書く。作業先のPull Requestには入らないので、`main` に向けた別のPull Requestで足す。
+- `main` は案内とリリースノートだけを置く。READMEを直すときは、`main` と作業先の両方に入れる。
 
 ## 基板を開く
 
